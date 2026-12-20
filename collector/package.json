@@ -1,0 +1,14 @@
+{
+  "name": "ofertas-collector",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Busca ofertas com links de afiliado e gera public/offers.json",
+  "scripts": {
+    "collect": "node src/index.js",
+    "add": "node src/add-offer.js",
+    "test": "node --test --experimental-test-coverage test/"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

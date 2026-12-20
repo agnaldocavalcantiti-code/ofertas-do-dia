@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fone-jbl-tune",
+    "title": "Fone JBL Tune 520BT (exemplo — troque pelo seu link)",
+    "store": "Mercado Livre",
+    "price": 199.9,
+    "originalPrice": 329.9,
+    "image": "https://exemplo.com/imagem.jpg",
+    "link": "https://mercadolivre.com/sec/SEU-LINK-DE-AFILIADO",
+    "category": "Eletrônicos",
+    "coupon": "CUPOM10",
+    "expiresAt": "2027-01-31"
+  }
+]

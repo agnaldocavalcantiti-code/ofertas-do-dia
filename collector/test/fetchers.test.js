@@ -1,0 +1,73 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const { fetchShopee } = require('../src/shopee');
+const { fetchAliexpress } = require('../src/aliexpress');
+const { loadManualOffers } = require('../src/manual');
+
+function mockFetch(t, response) {
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async (url, init) => {
+    calls.push({ url, init });
+    return { ok: response.ok ?? true, status: response.status ?? 200, json: async () => response.body };
+  });
+  return calls;
+}
+
+const keywords = [{ keyword: 'fone', category: 'Eletrônicos' }];
+
+test('fetchShopee envia assinatura e converte os produtos', async (t) => {
+  const calls = mockFetch(t, {
+    body: { data: { productOfferV2: { nodes: [
+      { itemId: 1, productName: 'Fone', priceMin: '50', priceDiscountRate: 50, offerLink: 'https://s.shopee.com.br/a' },
+      { itemId: 2, productName: 'Sem link', priceMin: '10' },
+    ] } } },
+  });
+  const offers = await fetchShopee({ appId: 'id', secret: 's', keywords });
+  assert.equal(offers.length, 1);
+  assert.match(calls[0].init.headers.Authorization, /^SHA256 Credential=id, Timestamp=\d+, Signature=[0-9a-f]{64}$/);
+});
+
+test('fetchShopee lança erro em HTTP ou GraphQL com falha', async (t) => {
+  mockFetch(t, { ok: false, status: 401 });
+  await assert.rejects(fetchShopee({ appId: 'id', secret: 's', keywords }), /HTTP 401/);
+  t.mock.restoreAll();
+  mockFetch(t, { body: { errors: [{ message: 'Invalid Signature' }] } });
+  await assert.rejects(fetchShopee({ appId: 'id', secret: 's', keywords }), /Invalid Signature/);
+});
+
+test('fetchAliexpress envia tracking ID e converte os produtos', async (t) => {
+  const calls = mockFetch(t, {
+    body: { aliexpress_affiliate_hotproduct_query_response: { resp_result: { result: { products: { product: [
+      { product_id: 1, product_title: 'Relógio', target_sale_price: '20', target_original_price: '40', promotion_link: 'https://s.click.aliexpress.com/e/_x' },
+    ] } } } } },
+  });
+  const offers = await fetchAliexpress({ appKey: 'k', secret: 's', trackingId: 'meu_id', keywords });
+  assert.equal(offers[0].discount, 50);
+  const sent = calls[0].init.body;
+  assert.equal(sent.get('tracking_id'), 'meu_id');
+  assert.match(sent.get('sign'), /^[0-9A-F]{64}$/);
+});
+
+test('fetchAliexpress lança erro quando a API responde com erro', async (t) => {
+  mockFetch(t, { body: { error_response: { msg: 'Invalid app key' } } });
+  await assert.rejects(fetchAliexpress({ appKey: 'k', secret: 's', trackingId: 't', keywords }), /Invalid app key/);
+  t.mock.restoreAll();
+  mockFetch(t, { ok: false, status: 500 });
+  await assert.rejects(fetchAliexpress({ appKey: 'k', secret: 's', trackingId: 't', keywords }), /HTTP 500/);
+});
+
+test('loadManualOffers ignora ofertas vencidas e inválidas', () => {
+  const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'ofertas-')), 'manual.json');
+  fs.writeFileSync(file, JSON.stringify([
+    { id: 'a', title: 'Válida', store: 'Amazon', price: 10, link: 'https://amzn.to/x' },
+    { id: 'b', title: 'Vencida', store: 'Amazon', price: 10, link: 'https://amzn.to/y', expiresAt: '2000-01-01' },
+    { id: 'c', title: 'Sem link', store: 'Amazon', price: 10 },
+  ]));
+  assert.deepEqual(loadManualOffers(file).map((o) => o.id), ['Amazon:a']);
+  assert.deepEqual(loadManualOffers(path.join(path.dirname(file), 'nao-existe.json')), []);
+  fs.writeFileSync(file, '{}');
+  assert.throws(() => loadManualOffers(file), /precisa ser uma lista/);
+});
