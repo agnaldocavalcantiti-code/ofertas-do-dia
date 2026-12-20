@@ -17,10 +17,11 @@ const ALLOWED_HOSTS = ['meli.la', 'mercadolivre.com', 'www.mercadolivre.com', 'm
 const CATEGORY_KEYWORDS = [
   ['Informática', ['placa de vídeo', 'placa gráfica', 'placa grafica', 'placa mãe', 'placa-mãe', 'placa mae', 'notebook', 'ssd', 'processador', 'monitor', 'teclado', 'mouse', 'memória ram', 'gabinete']],
   ['Eletrônicos', ['fone', 'celular', 'smartphone', 'smartwatch', 'carregador', 'tv ', 'smart tv', 'caixa de som', 'tablet', 'console']],
-  ['Casa', ['air fryer', 'fritadeira', 'panela', 'aspirador', 'cafeteira', 'liquidificador', 'organizador', 'colchão']],
-  ['Moda', ['tênis', 'camiseta', 'vestido', 'calça', 'jaqueta', 'bolsa', 'relógio']],
+  ['Casa', ['torneira', 'manta', 'sofá', 'lixeira', 'cozinha', 'banheiro', 'furadeira', 'parafusadeira', 'ferramenta', 'air fryer', 'fritadeira', 'panela', 'aspirador', 'cafeteira', 'liquidificador', 'organizador', 'colchão']],
+  ['Moda', ['cueca', 'meia', 'tênis', 'camiseta', 'vestido', 'calça', 'jaqueta', 'bolsa', 'relógio']],
   ['Beleza', ['perfume', 'skincare', 'maquiagem', 'shampoo', 'secador', 'chapinha']],
-  ['Infantil', ['brinquedo', 'boneca', 'lego', 'infantil']],
+  ['Esporte', ['bicicleta', 'patins', 'academia', 'esteira', 'halter']],
+  ['Infantil', ['brinquedo', 'baralho', 'jogos', 'boneca', 'lego', 'infantil']],
 ];
 
 // Minúsculas e sem acento: "Placa De Video" e "placa de vídeo" viram a mesma coisa.

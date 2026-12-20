@@ -88,6 +88,9 @@ test('guessCategory acerta pelo título e cai em Geral', () => {
   assert.equal(guessCategory('Placa Mãe Asus Tuf Gaming B550m'), 'Informática');
   assert.equal(guessCategory('Placa De Video Amd Radeon Rx580 8gb'), 'Informática');
   assert.equal(guessCategory('PLACA MAE GIGABYTE B550M'), 'Informática');
+  assert.equal(guessCategory('Torneira Cozinha Lorenzetti'), 'Casa');
+  assert.equal(guessCategory('Bicicleta Elétrica 1000w'), 'Esporte');
+  assert.equal(guessCategory('Kit 10 Cuecas Boxer Zorba'), 'Moda');
   assert.equal(guessCategory('Air Fryer Mondial 4L'), 'Casa');
   assert.equal(guessCategory('Coisa qualquer'), 'Geral');
 });
