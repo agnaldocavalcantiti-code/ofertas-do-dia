@@ -7,7 +7,7 @@ on:
   workflow_dispatch: # botão "Run workflow" para rodar na hora
   push:
     branches: [main]
-    paths: ['collector/**']
+    paths: ['collector/**', 'public/**', '.github/workflows/**']
 
 permissions:
   contents: read
