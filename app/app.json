@@ -27,6 +27,12 @@
     "scheme": "ofertasdodia",
     "plugins": [
       "expo-web-browser"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e14df1e0-bf6a-4621-80bb-f8f6e7463bc5"
+      }
+    },
+    "owner": "sam1991skzbr"
   }
 }
