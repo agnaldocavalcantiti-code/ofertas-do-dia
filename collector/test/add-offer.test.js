@@ -92,6 +92,8 @@ test('guessCategory acerta pelo título e cai em Geral', () => {
   assert.equal(guessCategory('Bicicleta Elétrica 1000w'), 'Esporte');
   assert.equal(guessCategory('Cadeira De Pesca Dobrável'), 'Esporte');
   assert.equal(guessCategory('Cadeira Escritório Ergonômica'), 'Casa');
+  assert.equal(guessCategory('Eps-6905 Balanca Inteligente Bluetooth'), 'Casa');
+  assert.equal(guessCategory('Secret Boom Box Metallic Gloss Labial'), 'Beleza');
   assert.equal(guessCategory('Kit 10 Cuecas Boxer Zorba'), 'Moda');
   assert.equal(guessCategory('Air Fryer Mondial 4L'), 'Casa');
   assert.equal(guessCategory('Coisa qualquer'), 'Geral');
