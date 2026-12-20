@@ -934,5 +934,23 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000
+  },
+  {
+    "id": "MLB1824627450",
+    "title": "Bebê Reborn Boneca Realista Princesa Menina Com Enxoval",
+    "store": "Mercado Livre",
+    "price": 96.99,
+    "originalPrice": 129.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_835218-MLB99721598973_112025-F.webp",
+    "link": "https://meli.la/1CckmFV",
+    "category": "Infantil",
+    "coupon": null,
+    "expiresAt": "2026-12-27",
+    "seller": null,
+    "officialStore": false,
+    "installments": null,
+    "freeShipping": false,
+    "rating": 4.3,
+    "soldCount": 500
   }
 ]
