@@ -6,7 +6,7 @@
   "scripts": {
     "collect": "node src/index.js",
     "add": "node src/add-offer.js",
-    "test": "node --test --experimental-test-coverage test/"
+    "test": "node --test --experimental-test-coverage \"test/**/*.test.js\""
   },
   "engines": {
     "node": ">=20"

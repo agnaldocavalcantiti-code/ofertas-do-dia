@@ -23,7 +23,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "test": "node --test --experimental-test-coverage test/",
+    "test": "node --test --experimental-test-coverage \"test/**/*.test.ts\"",
     "typecheck": "tsc --noEmit",
     "sync-offers": "node -e \"require('fs').copyFileSync('../public/offers.json','public/offers.json')\"",
     "dev": "npm run sync-offers && expo start --tunnel ngrok"
