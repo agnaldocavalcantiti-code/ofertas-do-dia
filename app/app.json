@@ -18,8 +18,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.agnaldocavalcanti.ofertasdodia",
-      "versionCode": 1
+      "package": "com.agnaldocavalcanti.ofertasdodia"
     },
     "web": {
       "favicon": "./assets/favicon.png"
