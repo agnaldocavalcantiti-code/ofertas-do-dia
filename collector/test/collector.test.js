@@ -26,6 +26,12 @@ test('createOffer ignora preço original menor que o preço atual', () => {
   assert.equal(offer.discount, 0);
 });
 
+test('createOffer descarta avaliação zerada ou fora de 0–5', () => {
+  assert.equal(createOffer({ ...base, rating: 0 }).rating, null);
+  assert.equal(createOffer({ ...base, rating: 9 }).rating, null);
+  assert.equal(createOffer({ ...base, rating: 4.7 }).rating, 4.7);
+});
+
 test('mergeOffers remove duplicadas e ordena pelo maior desconto', () => {
   const a = createOffer({ ...base, id: 'a', originalPrice: 60 });
   const b = createOffer({ ...base, id: 'b', originalPrice: 200 });

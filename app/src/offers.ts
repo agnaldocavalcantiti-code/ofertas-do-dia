@@ -77,7 +77,7 @@ export function parseOffer(value: unknown): Offer | null {
     officialStore: value.officialStore === true,
     installments: optionalString(value.installments),
     freeShipping: value.freeShipping === true,
-    rating: optionalNumber(value.rating),
+    rating: optionalRating(value.rating),
     soldCount: optionalNumber(value.soldCount),
   };
 }
@@ -88,6 +88,14 @@ function isIsoDate(value: unknown): value is string {
 
 function optionalNumber(value: unknown): number | null {
   return typeof value === 'number' && Number.isFinite(value) && value >= 0 ? value : null;
+}
+
+const MAX_RATING = 5;
+
+/** Nota de 0 a 5; zero significa "ainda sem avaliações" e não é mostrado. */
+function optionalRating(value: unknown): number | null {
+  const n = optionalNumber(value);
+  return n !== null && n > 0 && n <= MAX_RATING ? n : null;
 }
 
 /** Vencida = a data de validade já passou (vale até o fim do dia). */

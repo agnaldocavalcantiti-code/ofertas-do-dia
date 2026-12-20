@@ -92,6 +92,12 @@ test('parseOffer descarta extras com formato errado', () => {
   assert.equal(o?.freeShipping, false);
 });
 
+test('parseOffer trata avaliação zerada ou fora de 0–5 como sem avaliação', () => {
+  assert.equal(parseOffer({ ...valid, rating: 0 })?.rating, null);
+  assert.equal(parseOffer({ ...valid, rating: 7 })?.rating, null);
+  assert.equal(parseOffer({ ...valid, rating: 4.8 })?.rating, 4.8);
+});
+
 test('parseFeed esconde ofertas vencidas (a validade vale até o fim do dia)', () => {
   const now = new Date('2026-12-27T15:00:00');
   const feed = parseFeed(

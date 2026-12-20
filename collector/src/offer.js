@@ -7,6 +7,14 @@ function toNumber(value) {
   return Number.isFinite(n) ? n : null;
 }
 
+const MAX_RATING = 5;
+
+/** Nota de 0 a 5; zero significa "ainda sem avaliações" e vira null. */
+function toRating(value) {
+  const n = toNumber(value);
+  return n !== null && n > 0 && n <= MAX_RATING ? n : null;
+}
+
 function isHttpUrl(value) {
   try {
     const url = new URL(String(value));
@@ -43,7 +51,7 @@ function createOffer(raw) {
     officialStore: raw.officialStore === true,
     installments: raw.installments ? String(raw.installments).trim().slice(0, 80) : null,
     freeShipping: raw.freeShipping === true,
-    rating: toNumber(raw.rating),
+    rating: toRating(raw.rating),
     soldCount: toNumber(raw.soldCount),
   });
 }
