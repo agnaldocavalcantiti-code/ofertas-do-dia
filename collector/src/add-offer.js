@@ -17,10 +17,10 @@ const ALLOWED_HOSTS = ['meli.la', 'mercadolivre.com', 'www.mercadolivre.com', 'm
 const CATEGORY_KEYWORDS = [
   ['Informática', ['placa de vídeo', 'placa gráfica', 'placa grafica', 'placa mãe', 'placa-mãe', 'placa mae', 'notebook', 'ssd', 'processador', 'monitor', 'teclado', 'mouse', 'memória ram', 'gabinete']],
   ['Eletrônicos', ['fone', 'celular', 'smartphone', 'smartwatch', 'carregador', 'tv ', 'smart tv', 'caixa de som', 'tablet', 'console']],
-  ['Casa', ['torneira', 'manta', 'sofá', 'lixeira', 'cozinha', 'banheiro', 'furadeira', 'parafusadeira', 'ferramenta', 'air fryer', 'fritadeira', 'panela', 'aspirador', 'cafeteira', 'liquidificador', 'organizador', 'colchão']],
+  ['Casa', ['toalha', 'cadeira de escritório', 'cadeira escritório', 'soprador', 'churrasqueira', 'espelho', 'torneira', 'manta', 'sofá', 'lixeira', 'cozinha', 'banheiro', 'furadeira', 'parafusadeira', 'ferramenta', 'air fryer', 'fritadeira', 'panela', 'aspirador', 'cafeteira', 'liquidificador', 'organizador', 'colchão']],
   ['Moda', ['cueca', 'meia', 'tênis', 'camiseta', 'vestido', 'calça', 'jaqueta', 'bolsa', 'relógio']],
   ['Beleza', ['perfume', 'skincare', 'maquiagem', 'shampoo', 'secador', 'chapinha']],
-  ['Esporte', ['bicicleta', 'patins', 'academia', 'esteira', 'halter']],
+  ['Esporte', ['pesca', 'camping', 'bicicleta', 'patins', 'academia', 'esteira', 'halter']],
   ['Infantil', ['brinquedo', 'baralho', 'jogos', 'boneca', 'lego', 'infantil']],
 ];
 
