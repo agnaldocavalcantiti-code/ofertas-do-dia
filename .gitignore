@@ -2,3 +2,5 @@ node_modules/
 .env
 .env.local
 public/offers.json
+collector/.posted.json
+collector/post-whatsapp.txt

@@ -60,6 +60,18 @@ Cada cadastro abre o link uma vez (conta 1 clique no painel, como se você abris
 
 Para editar à mão, use `collector/manual-offers.json` (modelo em `manual-offers.example.json`).
 
+### Gerar o post do WhatsApp com as melhores ofertas
+
+```bash
+cd collector
+npm run post                         # 5 ofertas com 30%+ de desconto
+npm run post -- --qtd 3 --min 50     # 3 ofertas com 50%+
+npm run post -- --categoria Casa     # só de uma categoria
+npm run post -- --repetir            # inclui ofertas já postadas
+```
+
+O texto sai pronto com a formatação do WhatsApp (negrito, preço antigo riscado, aviso de afiliado), é **copiado para a área de transferência** e salvo em `collector/post-whatsapp.txt`. Ofertas já postadas ficam de fora por 3 dias, para o canal não repetir. Antes de postar, confira se o preço ainda vale.
+
 ## Passo 3 — Rode o app no seu celular
 
 ```powershell
