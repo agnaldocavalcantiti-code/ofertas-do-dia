@@ -952,5 +952,41 @@
     "freeShipping": false,
     "rating": 4.3,
     "soldCount": 500
+  },
+  {
+    "id": "MLB4278710193",
+    "title": "Bebê Boneca Reborn Menina Fofinha Corpinho Silicone Maddie",
+    "store": "Mercado Livre",
+    "price": 92.89,
+    "originalPrice": 199.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_753658-MLB96615693507_102025-F.webp",
+    "link": "https://meli.la/1JMVGeT",
+    "category": "Infantil",
+    "coupon": null,
+    "expiresAt": "2026-12-27",
+    "seller": null,
+    "officialStore": false,
+    "installments": null,
+    "freeShipping": false,
+    "rating": 4,
+    "soldCount": 1000
+  },
+  {
+    "id": "MLB5449311871",
+    "title": "Boneca Bebê Corpo De Pano 60 Cm Com Chupeta",
+    "store": "Mercado Livre",
+    "price": 321.52,
+    "originalPrice": 576.58,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_944270-CBT118390153658_102026-F.webp",
+    "link": "https://meli.la/2EWHSie",
+    "category": "Infantil",
+    "coupon": null,
+    "expiresAt": "2026-12-27",
+    "seller": null,
+    "officialStore": false,
+    "installments": "12x R$ 31,45",
+    "freeShipping": false,
+    "rating": null,
+    "soldCount": null
   }
 ]
