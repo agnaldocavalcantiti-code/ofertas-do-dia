@@ -8,7 +8,7 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.seunome.ofertasdodia"
+      "bundleIdentifier": "com.agnaldocavalcanti.ofertasdodia"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,7 +18,8 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.seunome.ofertasdodia"
+      "package": "com.agnaldocavalcanti.ofertasdodia",
+      "versionCode": 1
     },
     "web": {
       "favicon": "./assets/favicon.png"
