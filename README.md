@@ -60,7 +60,7 @@ Cada cadastro abre o link uma vez (conta 1 clique no painel, como se você abris
 
 ### Preços conferidos 2 vezes ao dia
 
-Às 8h e às 18h (Brasília) a automação abre o link de cada oferta do Mercado Livre e atualiza o preço:
+A cada coleta, se a última conferência tiver 10 horas ou mais (na prática, 2 vezes ao dia), a automação abre o link de cada oferta do Mercado Livre e atualiza o preço:
 
 - preço igual ou menor que o do cadastro: o app mostra o preço novo;
 - preço maior que o do cadastro: a oferta some do app (fica com `"hidden": true`) e volta sozinha se o preço cair de novo;

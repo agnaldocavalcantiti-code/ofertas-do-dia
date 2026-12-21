@@ -1,5 +1,7 @@
 // Atualiza os preços das ofertas do Mercado Livre em manual-offers.json.
-// Uso: npm run refresh   (o GitHub Actions roda 2 vezes ao dia)
+// Uso: npm run refresh                    (confere agora)
+//      npm run refresh -- --se-passou 10  (só confere se a última conferência tem 10 horas ou mais)
+// O GitHub Actions roda a segunda forma em toda coleta: se ele pular um horário, a próxima compensa.
 //
 // Regras:
 // - preço igual ou menor que o do cadastro (basePrice): atualiza preço, desconto e parcelas;
@@ -22,6 +24,18 @@ function isMercadoLivre(offer) {
 
 function isExpired(offer, now) {
   return Boolean(offer.expiresAt) && new Date(offer.expiresAt).getTime() <= now.getTime();
+}
+
+/** Data da conferência mais recente (checkedAt), ou null se nunca conferiu. */
+function lastCheckedAt(list) {
+  const times = list.map((o) => Date.parse(o.checkedAt ?? '')).filter(Number.isFinite);
+  return times.length ? new Date(Math.max(...times)) : null;
+}
+
+/** true se nunca conferiu ou se a última conferência tem `hours` horas ou mais. */
+function isDue(list, now, hours) {
+  const last = lastCheckedAt(list);
+  return last === null || now.getTime() - last.getTime() >= hours * 3600000;
 }
 
 /** Nova oferta com os dados da página aplicados. `page` null = produto não está mais na página. */
@@ -88,8 +102,23 @@ async function refreshOffers(list, { fetcher = fetchPage, now = new Date(), paus
   });
 }
 
-async function main() {
+function parseArgs(argv) {
+  if (argv.length === 0) return { minHours: null };
+  const hours = Number(argv[1]);
+  if (argv[0] !== '--se-passou' || argv.length !== 2 || !(hours >= 0)) {
+    throw new Error('Uso: npm run refresh [-- --se-passou HORAS]');
+  }
+  return { minHours: hours };
+}
+
+async function main(argv) {
+  const { minHours } = parseArgs(argv);
   const list = JSON.parse(fs.readFileSync(MANUAL_FILE, 'utf8'));
+  if (minHours !== null && !isDue(list, new Date(), minHours)) {
+    const last = lastCheckedAt(list).toISOString();
+    console.info(`Última conferência em ${last}, há menos de ${minHours} horas. Nada a fazer.`);
+    return;
+  }
   const updated = await refreshOffers(list);
   fs.writeFileSync(MANUAL_FILE, JSON.stringify(updated, null, 2) + '\n');
   const hidden = updated.filter((o) => o.hidden).length;
@@ -97,10 +126,10 @@ async function main() {
 }
 
 if (require.main === module) {
-  main().catch((error) => {
+  main(process.argv.slice(2)).catch((error) => {
     console.error(`✖ ${error.message}`);
     process.exit(1);
   });
 }
 
-module.exports = { applyRefresh, refreshOffers };
+module.exports = { applyRefresh, refreshOffers, isDue, lastCheckedAt, parseArgs };
