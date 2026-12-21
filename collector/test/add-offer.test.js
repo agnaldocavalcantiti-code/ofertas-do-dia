@@ -85,6 +85,8 @@ test('parcelas com marcador desconhecido ou fora do padrão "Nx" são descartada
 
 test('guessCategory acerta pelo título e cai em Geral', () => {
   assert.equal(guessCategory('Placa gráfica Gigabyte'), 'Informática');
+  assert.equal(guessCategory('Controle Sem Fio Sony DualSense para PlayStation 5'), 'Games');
+  assert.equal(guessCategory('Cartão de Memória Micro SD SanDisk 128GB'), 'Informática');
   assert.equal(guessCategory('Placa Mãe Asus Tuf Gaming B550m'), 'Informática');
   assert.equal(guessCategory('Placa De Video Amd Radeon Rx580 8gb'), 'Informática');
   assert.equal(guessCategory('PLACA MAE GIGABYTE B550M'), 'Informática');
