@@ -88,3 +88,15 @@ test('refreshOffers: se a maioria das páginas não tem o produto, não altera n
   const fetcher = async (link) => (link.endsWith('/a') ? html('80,00') : '<html></html>');
   await assert.rejects(refreshOffers(list, { fetcher, now, pauseMs: 0, log: () => {} }), /mudou a página/);
 });
+
+test('isDue: confere se nunca conferiu ou se passou o intervalo', () => {
+  const { isDue, parseArgs } = require('../src/refresh-prices');
+  assert.equal(isDue([offer()], now, 10), true);
+  const at = (h) => offer({ checkedAt: new Date(now.getTime() - h * 3600000).toISOString() });
+  assert.equal(isDue([at(9), offer()], now, 10), false);
+  assert.equal(isDue([at(10)], now, 10), true);
+  assert.equal(isDue([at(12), at(3)], now, 10), false); // vale a mais recente
+  assert.deepEqual(parseArgs([]), { minHours: null });
+  assert.deepEqual(parseArgs(['--se-passou', '10']), { minHours: 10 });
+  assert.throws(() => parseArgs(['--se-passou']), /Uso/);
+});

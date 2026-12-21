@@ -4,7 +4,7 @@ name: Coletar ofertas
 on:
   schedule:
     - cron: '0 */3 * * *' # a cada 3 horas
-    - cron: '5 11,21 * * *' # 8h05 e 18h05 (Brasília): também confere os preços no Mercado Livre
+    - cron: '5 11,21 * * *' # 8h05 e 18h05 (Brasília): horários extras, caso o GitHub pule algum
   workflow_dispatch: # botão "Run workflow" para rodar na hora
     inputs:
       atualizar_precos:
@@ -39,11 +39,12 @@ jobs:
         working-directory: collector
         run: npm test
       - name: Conferir preços no Mercado Livre
-        if: github.event.schedule == '5 11,21 * * *' || inputs.atualizar_precos
         continue-on-error: true # se o Mercado Livre falhar, publica as ofertas como estavam
         working-directory: collector
         run: |
-          npm run refresh
+          # Toda coleta confere se a última conferência tem 10 horas ou mais (o GitHub às vezes
+          # pula horários agendados). Marcando "Conferir os preços" no Run workflow, confere na hora.
+          if [ "${{ inputs.atualizar_precos }}" = "true" ]; then npm run refresh; else npm run refresh -- --se-passou 10; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add manual-offers.json
