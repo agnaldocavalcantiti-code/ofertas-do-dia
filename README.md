@@ -62,7 +62,7 @@ Cada cadastro abre o link uma vez (conta 1 clique no painel, como se você abris
 
 A cada coleta, se a última conferência tiver 10 horas ou mais (na prática, 2 vezes ao dia), a automação abre o link de cada oferta do Mercado Livre e atualiza o preço:
 
-- preço igual ou menor que o do cadastro: o app mostra o preço novo;
+- preço igual ou menor que o do cadastro: o app mostra o preço novo (se o anúncio não tiver preço antigo e o preço caiu, o do cadastro aparece riscado);
 - preço maior que o do cadastro: a oferta some do app (fica com `"hidden": true`) e volta sozinha se o preço cair de novo;
 - produto fora do ar: a oferta some do app;
 - página não abriu: a oferta fica como estava.

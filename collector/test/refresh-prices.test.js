@@ -100,3 +100,12 @@ test('isDue: confere se nunca conferiu ou se passou o intervalo', () => {
   assert.deepEqual(parseArgs(['--se-passou', '10']), { minHours: 10 });
   assert.throws(() => parseArgs(['--se-passou']), /Uso/);
 });
+
+test('anúncio sem preço antigo: preço do cadastro fica riscado se o preço cair', () => {
+  const caiu = applyRefresh(offer({ originalPrice: null }), page(90, { originalPrice: null }), now);
+  assert.equal(caiu.originalPrice, 100);
+  const igual = applyRefresh(offer({ originalPrice: null }), page(100, { originalPrice: null }), now);
+  assert.equal(igual.originalPrice, null);
+  const comDe = applyRefresh(offer(), page(90, { originalPrice: 120 }), now);
+  assert.equal(comDe.originalPrice, 120); // o "de" do anúncio tem preferência
+});

@@ -5,6 +5,7 @@
 //
 // Regras:
 // - preço igual ou menor que o do cadastro (basePrice): atualiza preço, desconto e parcelas;
+//   se o anúncio não tem preço antigo e o preço caiu, o do cadastro vira o preço riscado;
 // - preço maior que o do cadastro: esconde a oferta (hidden: true) até o preço voltar;
 // - produto sumiu da página: esconde a oferta;
 // - página não abriu (erro de rede, bloqueio): não mexe na oferta.
@@ -48,7 +49,8 @@ function applyRefresh(offer, page, now = new Date()) {
     ...offer,
     basePrice,
     price: page.price,
-    originalPrice: page.originalPrice,
+    // Sem preço antigo no anúncio e o preço caiu: o preço do cadastro aparece riscado.
+    originalPrice: page.originalPrice ?? (page.price < basePrice ? basePrice : null),
     installments: page.installments ?? offer.installments,
     freeShipping: page.freeShipping,
     rating: page.rating ?? offer.rating,
