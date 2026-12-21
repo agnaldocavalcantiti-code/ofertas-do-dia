@@ -73,6 +73,8 @@ function buildOffer(page, options, today = new Date()) {
     title: page.title,
     store: 'Mercado Livre',
     price: page.price,
+    // Preço do cadastro: se o preço na loja passar dele, a atualização automática esconde a oferta.
+    basePrice: page.price,
     originalPrice: page.originalPrice,
     image: page.image,
     link: options.link,
@@ -99,6 +101,8 @@ async function fetchPage(link) {
     headers: { 'User-Agent': BROWSER_UA, 'Accept-Language': 'pt-BR,pt;q=0.9' },
   });
   if (!res.ok) throw new Error(`O Mercado Livre respondeu ${res.status}. Tente de novo em instantes.`);
+  // Tela de "verificação de conta": o site barrou o acesso automático, não é a página do produto.
+  if (res.url.includes('/account-verification')) throw new Error('O Mercado Livre pediu verificação de conta.');
   return res.text();
 }
 
@@ -136,4 +140,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildOffer, upsertOffer, guessCategory, parseArgs, validateLink };
+module.exports = { fetchPage, buildOffer, upsertOffer, guessCategory, parseArgs, validateLink };

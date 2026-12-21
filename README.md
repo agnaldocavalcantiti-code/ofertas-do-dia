@@ -58,6 +58,19 @@ avaliação, vendidos, categoria e validade (7 dias). Opções:
 `--categoria "Casa"`, `--cupom CUPOM10`, `--dias 3`. Rodar de novo com o mesmo link atualiza o preço.
 Cada cadastro abre o link uma vez (conta 1 clique no painel, como se você abrisse).
 
+### Preços conferidos 2 vezes ao dia
+
+Às 8h e às 18h (Brasília) a automação abre o link de cada oferta do Mercado Livre e atualiza o preço:
+
+- preço igual ou menor que o do cadastro: o app mostra o preço novo;
+- preço maior que o do cadastro: a oferta some do app (fica com `"hidden": true`) e volta sozinha se o preço cair de novo;
+- produto fora do ar: a oferta some do app;
+- página não abriu: a oferta fica como estava.
+
+Cada conferência abre o seu link de afiliado, então conta 1 clique no painel por oferta, 2 vezes ao dia.
+Para conferir na hora: **Actions → Coletar ofertas → Run workflow** e marque *Conferir os preços*.
+A automação grava os preços em `manual-offers.json`, então rode `git pull` antes de cadastrar ofertas novas.
+
 Para editar à mão, use `collector/manual-offers.json` (modelo em `manual-offers.example.json`).
 
 ### Gerar o post do WhatsApp com as melhores ofertas

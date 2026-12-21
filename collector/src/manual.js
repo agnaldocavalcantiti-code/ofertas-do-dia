@@ -10,6 +10,7 @@ function loadManualOffers(filePath) {
   if (!Array.isArray(list)) throw new Error(`${filePath} precisa ser uma lista []`);
   const now = Date.now();
   return list
+    .filter((o) => !o.hidden) // escondida pela atualização de preços (subiu ou saiu do ar)
     .filter((o) => !o.expiresAt || new Date(o.expiresAt).getTime() > now)
     .map((o) => createOffer(o))
     .filter(Boolean);
