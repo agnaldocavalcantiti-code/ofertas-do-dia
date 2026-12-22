@@ -1484,5 +1484,24 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000
+  },
+  {
+    "id": "MLB5210370565",
+    "title": "Ssd Nvme M.2 2tb Gen 4.0 5000mb/s Darkplayer Pro Gamer Preto",
+    "store": "Mercado Livre",
+    "price": 1597,
+    "basePrice": 1597,
+    "originalPrice": null,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_970702-MLB117427656319_092026-F.webp",
+    "link": "https://meli.la/1VrvxWf",
+    "category": "Informática",
+    "coupon": null,
+    "expiresAt": "2026-12-29",
+    "seller": null,
+    "officialStore": false,
+    "installments": "12x R$ 153,58",
+    "freeShipping": false,
+    "rating": 5,
+    "soldCount": 100
   }
 ]
