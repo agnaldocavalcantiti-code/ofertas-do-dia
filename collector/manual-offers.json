@@ -3,8 +3,8 @@
     "id": "MLB77247350",
     "title": "Placa gráfica Gigabyte Radeon Rx 9050 Gaming Oc 8gb Gddr6",
     "store": "Mercado Livre",
-    "price": 2548.9,
-    "originalPrice": null,
+    "price": 2399,
+    "originalPrice": 2548.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_801416-MLA116120319105_082026-F.webp",
     "link": "https://meli.la/13aRZzz",
     "category": "Informática",
@@ -12,12 +12,12 @@
     "expiresAt": "2026-12-27",
     "seller": "TNT Info",
     "officialStore": true,
-    "installments": "10x R$ 254,89 sem juros",
+    "installments": "12x R$ 230,67",
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 2548.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB63335606",
@@ -37,7 +37,7 @@
     "rating": 4.8,
     "soldCount": 100000,
     "basePrice": 1034,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -45,8 +45,8 @@
     "id": "MLB55044657",
     "title": "Celular Samsung Galaxy A17 Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc, Ip54 - Cinza",
     "store": "Mercado Livre",
-    "price": 1139,
-    "originalPrice": 1499,
+    "price": 995.46,
+    "originalPrice": 1199,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_807545-MLA91949036595_092025-F.webp",
     "link": "https://meli.la/22NBovo",
     "category": "Eletrônicos",
@@ -59,15 +59,13 @@
     "rating": 4.9,
     "soldCount": 50000,
     "basePrice": 1059,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
-    "hidden": true,
-    "hiddenReason": "preço subiu"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB81040696",
     "title": "Celular Motorola Moto G06 128gb 4gb Ram Orange Laranja",
     "store": "Mercado Livre",
-    "price": 799.43,
+    "price": 793.48,
     "originalPrice": 1699,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_849630-MLA120228470163_102026-F.webp",
     "link": "https://meli.la/1w5Zb3k",
@@ -79,11 +77,9 @@
     "installments": "12x R$ 84,76",
     "freeShipping": true,
     "rating": 4.9,
-    "soldCount": 50000,
+    "soldCount": 10000,
     "basePrice": 793.48,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
-    "hidden": true,
-    "hiddenReason": "preço subiu"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB36476927",
@@ -103,14 +99,14 @@
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 739.1,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB23042752",
     "title": "Placa-Mãe ASRock B450M Steel Legend AM4 DDR4 M-ATX com 2 Slots M.2",
     "store": "Mercado Livre",
-    "price": 669,
-    "originalPrice": 769,
+    "price": 674,
+    "originalPrice": 729.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_875617-MLA99977505459_112025-F.webp",
     "link": "https://meli.la/1C3Q4dS",
     "category": "Informática",
@@ -118,19 +114,19 @@
     "expiresAt": "2026-12-27",
     "seller": "Mega Byte",
     "officialStore": true,
-    "installments": "12x R$ 64,69",
+    "installments": "12x R$ 65,18",
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 5000,
     "basePrice": 729.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB22492221",
     "title": "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto",
     "store": "Mercado Livre",
-    "price": 870.96,
-    "originalPrice": null,
+    "price": 796,
+    "originalPrice": 1397,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_846714-MLA99464080574_112025-F.webp",
     "link": "https://meli.la/1VWsx2E",
     "category": "Informática",
@@ -138,12 +134,12 @@
     "expiresAt": "2026-12-27",
     "seller": "GHOX",
     "officialStore": true,
-    "installments": "12x R$ 84,22",
+    "installments": "12x R$ 76,97",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 691.2,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -165,7 +161,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 1059,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB22661333",
@@ -185,7 +181,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 450,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -207,14 +203,14 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 1499,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB35152824",
     "title": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
     "store": "Mercado Livre",
-    "price": 2122,
-    "originalPrice": null,
+    "price": 1884,
+    "originalPrice": 1899,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_935641-MLA99453190476_112025-F.webp",
     "link": "https://meli.la/2Ug8NaJ",
     "category": "Informática",
@@ -227,7 +223,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 1799,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -249,7 +245,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 144.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB41630968",
@@ -269,7 +265,7 @@
     "rating": 4.8,
     "soldCount": 5000,
     "basePrice": 480,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -291,7 +287,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 999,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB51865733",
@@ -311,7 +307,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 4752,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -333,7 +329,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 327,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB26915018",
@@ -353,7 +349,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 2941,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB51884839",
@@ -373,14 +369,14 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 6499.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB34285433",
     "title": "Placa de Video AMD Radeon rx 550 4gb",
     "store": "Mercado Livre",
-    "price": 695.99,
-    "originalPrice": 800,
+    "price": 733,
+    "originalPrice": 1099,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_862295-MLA99418754940_112025-F.webp",
     "link": "https://meli.la/2GeKanh",
     "category": "Informática",
@@ -388,12 +384,12 @@
     "expiresAt": "2026-12-27",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 67,30",
+    "installments": "10x R$ 73,30 sem juros",
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 647.27,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -415,7 +411,7 @@
     "rating": 4.7,
     "soldCount": 1000,
     "basePrice": 328,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB7191399554",
@@ -435,7 +431,7 @@
     "rating": 4.7,
     "soldCount": 5000,
     "basePrice": 129.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB6297621690",
@@ -455,7 +451,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 159.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB20628863",
@@ -475,13 +471,13 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 157.34,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB4723259905",
     "title": "Relógio Olevs 3615 Masculino Aço A Prova D'água Luminoso",
     "store": "Mercado Livre",
-    "price": 128.16,
+    "price": 99,
     "originalPrice": 320.4,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_786789-MLB112468111703_052026-F.webp",
     "link": "https://meli.la/1i6W7to",
@@ -495,7 +491,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 128.16,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB87417979",
@@ -512,10 +508,10 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": false,
-    "rating": 4.8,
+    "rating": 4.9,
     "soldCount": 500,
     "basePrice": 119.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB79377221",
@@ -535,7 +531,7 @@
     "rating": 4.6,
     "soldCount": 10000,
     "basePrice": 39.98,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB25656186",
@@ -555,7 +551,7 @@
     "rating": 4.6,
     "soldCount": 50000,
     "basePrice": 52.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB28616816",
@@ -575,7 +571,7 @@
     "rating": 4.7,
     "soldCount": 10000,
     "basePrice": 34.43,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB7783572330",
@@ -595,7 +591,7 @@
     "rating": 0,
     "soldCount": 100,
     "basePrice": 3879,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "indisponível"
   },
@@ -617,7 +613,7 @@
     "rating": 4.8,
     "soldCount": 5000,
     "basePrice": 69.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB61442262",
@@ -637,7 +633,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 64.6,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB6607592280",
@@ -657,7 +653,7 @@
     "rating": 4.3,
     "soldCount": 10000,
     "basePrice": 69.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB7894692408",
@@ -677,7 +673,7 @@
     "rating": 0,
     "soldCount": 250000,
     "basePrice": 45.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB81507084",
@@ -697,7 +693,7 @@
     "rating": 4.6,
     "soldCount": 10000,
     "basePrice": 44.29,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB80698023",
@@ -717,7 +713,7 @@
     "rating": 4.8,
     "soldCount": 500,
     "basePrice": 6099,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -739,7 +735,7 @@
     "rating": 4.7,
     "soldCount": 10000,
     "basePrice": 59.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -747,8 +743,8 @@
     "id": "MLB51435621",
     "title": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
     "store": "Mercado Livre",
-    "price": 507.3,
-    "originalPrice": 899,
+    "price": 509.9,
+    "originalPrice": 869,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-F.webp",
     "link": "https://meli.la/1VQWKoj",
     "category": "Informática",
@@ -756,12 +752,14 @@
     "expiresAt": "2026-12-27",
     "seller": "Turum",
     "officialStore": true,
-    "installments": "10x R$ 52,50 sem juros",
+    "installments": "12x R$ 49,31",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 507.3,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB4870704364",
@@ -779,9 +777,9 @@
     "installments": null,
     "freeShipping": false,
     "rating": 4.8,
-    "soldCount": 10000,
+    "soldCount": 50000,
     "basePrice": 22.79,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB6149247602",
@@ -801,7 +799,7 @@
     "rating": 4.7,
     "soldCount": 1000,
     "basePrice": 141.39,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB3240424598",
@@ -821,7 +819,7 @@
     "rating": 4.8,
     "soldCount": 250000,
     "basePrice": 69.8,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB44029447",
@@ -841,13 +839,13 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 79.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB70065017",
     "title": "Relógio Inteligente Smartwatch Aurafit Am05 Tela Amoled 1.43 Laranja Sport Preto",
     "store": "Mercado Livre",
-    "price": 215.46,
+    "price": 207,
     "originalPrice": 315,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_808348-MLA111994755843_052026-F.webp",
     "link": "https://meli.la/1oq1MBz",
@@ -861,7 +859,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 226.8,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB4321927376",
@@ -881,13 +879,13 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 99.89,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB69565361",
     "title": "Chapinha Profissional 2 em 1 Prancha de Cabelo para Progressiva Bivolt 230°C Cerâmica com Íons Negativos Display LED Aquecimento Alisadora Rápido 15S Cabo 360° Rosa com Luva e Acessórios Viagem",
     "store": "Mercado Livre",
-    "price": 119.99,
+    "price": 98.04,
     "originalPrice": 258,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_654465-MLA118109198585_092026-F.webp",
     "link": "https://meli.la/2idPzGd",
@@ -901,7 +899,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 119.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB73509551",
@@ -921,7 +919,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 93.06,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -943,7 +941,7 @@
     "rating": 0,
     "soldCount": 25,
     "basePrice": 1990,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -965,7 +963,7 @@
     "rating": 4.4,
     "soldCount": 10000,
     "basePrice": 48.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB65374941",
@@ -985,7 +983,7 @@
     "rating": 4.8,
     "soldCount": 100000,
     "basePrice": 24.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB47469219",
@@ -1005,7 +1003,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 313.14,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB5704297313",
@@ -1025,7 +1023,7 @@
     "rating": 0,
     "soldCount": 100,
     "basePrice": 116.3,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB75505294",
@@ -1045,7 +1043,7 @@
     "rating": 4.9,
     "soldCount": 100000,
     "basePrice": 32.9,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB1824627450",
@@ -1065,7 +1063,7 @@
     "rating": 4.3,
     "soldCount": 500,
     "basePrice": 96.99,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB4278710193",
@@ -1085,7 +1083,7 @@
     "rating": 4,
     "soldCount": 1000,
     "basePrice": 92.89,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "indisponível"
   },
@@ -1107,7 +1105,7 @@
     "rating": null,
     "soldCount": null,
     "basePrice": 321.52,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB50196682",
@@ -1127,13 +1125,13 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 50000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB33997846",
     "title": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
     "store": "Mercado Livre",
-    "price": 439.9,
+    "price": 434,
     "basePrice": 699.9,
     "originalPrice": 699.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_773668-MLA123448241961_122026-F.webp",
@@ -1143,11 +1141,11 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 42,54",
-    "freeShipping": false,
+    "installments": "12x R$ 41,97",
+    "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB18010993",
@@ -1167,7 +1165,7 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB51757399",
@@ -1185,9 +1183,9 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": false,
-    "rating": 4.2,
+    "rating": 4.1,
     "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB39960346",
@@ -1207,7 +1205,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1229,7 +1227,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 500,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB74108173",
@@ -1248,14 +1246,14 @@
     "installments": "12x R$ 66,63",
     "freeShipping": false,
     "rating": 4.9,
-    "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "soldCount": 50000,
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB57081243",
     "title": "Console PlayStation 5 Slim Digital - Pacote Astro Bot e Gran Turismo 7 - Branco",
     "store": "Mercado Livre",
-    "price": 4999,
+    "price": 5841,
     "basePrice": 5850,
     "originalPrice": 5850,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_789138-MLA92968175729_092025-F.webp",
@@ -1265,17 +1263,17 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "10x R$ 499,90 sem juros",
+    "installments": "12x R$ 561,42",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB48468943",
     "title": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível",
     "store": "Mercado Livre",
-    "price": 144.9,
+    "price": 146.9,
     "basePrice": 157.31,
     "originalPrice": 209,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_743438-MLA105468591979_012026-F.webp",
@@ -1289,7 +1287,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB24588020",
@@ -1308,8 +1306,8 @@
     "installments": null,
     "freeShipping": true,
     "rating": 4.8,
-    "soldCount": 100000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "soldCount": 250000,
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB58623212",
@@ -1329,7 +1327,7 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB47044981",
@@ -1349,7 +1347,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1357,9 +1355,9 @@
     "id": "MLB47519001",
     "title": "Fone de Ouvido Eardbud AIWA AWS-EB-05-B Bluetooth IPX4 24 Horas de bateria",
     "store": "Mercado Livre",
-    "price": 129,
+    "price": 119,
     "basePrice": 125.47,
-    "originalPrice": 164.9,
+    "originalPrice": 169.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_980288-MLA99966340125_112025-F.webp",
     "link": "https://meli.la/28EmxBv",
     "category": "Eletrônicos",
@@ -1368,18 +1366,16 @@
     "seller": null,
     "officialStore": false,
     "installments": "4x R$ 32,25 sem juros",
-    "freeShipping": false,
+    "freeShipping": true,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
-    "hidden": true,
-    "hiddenReason": "preço subiu"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB15578948",
     "title": "Liquidificador Turbo Power Mondial 550W - L-99 FB",
     "store": "Mercado Livre",
-    "price": 90.57,
+    "price": 91.25,
     "basePrice": 91.93,
     "originalPrice": 172.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744049-MLA99539379058_122025-F.webp",
@@ -1391,9 +1387,9 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": false,
-    "rating": 4.8,
+    "rating": 0,
     "soldCount": 250000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB27080589",
@@ -1413,7 +1409,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z",
+    "checkedAt": "2026-12-23T05:40:50.706Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1435,15 +1431,15 @@
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 500000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB22511808",
     "title": "Aspirador de Pó Vertical e Portátil WAP High Speed Plus 1350W 3 em 1",
     "store": "Mercado Livre",
-    "price": 139.9,
+    "price": 139,
     "basePrice": 139.9,
-    "originalPrice": 207,
+    "originalPrice": 227,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_755199-MLA118281129606_102026-F.webp",
     "link": "https://meli.la/31sk5Hh",
     "category": "Casa",
@@ -1455,15 +1451,15 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB70393569",
     "title": "Chaleira Elétrica 1,8l Ferve Água Rápido Inox Café Chá Inox",
     "store": "Mercado Livre",
-    "price": 43.61,
+    "price": 34.76,
     "basePrice": 43.61,
-    "originalPrice": 49,
+    "originalPrice": 39.5,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_811182-MLA111346833822_052026-F.webp",
     "link": "https://meli.la/2FJ7Q62",
     "category": "Casa",
@@ -1475,7 +1471,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB80559379",
@@ -1495,7 +1491,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB77835608",
@@ -1515,7 +1511,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   },
   {
     "id": "MLB5210370565",
@@ -1535,6 +1531,6 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 100,
-    "checkedAt": "2026-12-22T16:36:09.294Z"
+    "checkedAt": "2026-12-23T05:40:50.706Z"
   }
 ]
