@@ -5,6 +5,7 @@ import {
   ActivityIndicator,
   Alert,
   AppState,
+  BackHandler,
   FlatList,
   Linking,
   Pressable,
@@ -17,9 +18,16 @@ import {
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { loadOffers } from './src/api';
+import { AboutScreen } from './src/components/AboutScreen';
+import { AlertsToggle } from './src/components/AlertsToggle';
+import { FavoritesScreen } from './src/components/FavoritesScreen';
 import { OfferCard } from './src/components/OfferCard';
+import { TabBar, type Tab } from './src/components/TabBar';
+import { listFavoriteItems } from './src/favorites';
 import { ALL_CATEGORIES, filterOffers, formatUpdatedAt, isStale, listCategories, type Offer } from './src/offers';
+import { ALERTS_SUPPORTED, useAlertOpened } from './src/priceAlerts';
 import { colors, radius, space } from './src/theme';
+import { useFavorites } from './src/useFavorites';
 
 function useOffers() {
   const [offers, setOffers] = useState<Offer[]>([]);
@@ -75,21 +83,31 @@ function useOffers() {
 // Para elas, a oferta abre num navegador dentro do app, já na página do produto.
 const IN_APP_BROWSER_STORES = new Set(['Mercado Livre']);
 
+const BROWSER_OPTIONS: WebBrowser.WebBrowserOpenOptions = {
+  toolbarColor: colors.background,
+  controlsColor: colors.text,
+  dismissButtonStyle: 'close',
+  presentationStyle: WebBrowser.WebBrowserPresentationStyle.FULL_SCREEN,
+};
+
+function showOpenError() {
+  Alert.alert('Não foi possível abrir', 'Tente novamente em instantes.');
+}
+
+function openInApp(url: string) {
+  WebBrowser.openBrowserAsync(url, BROWSER_OPTIONS).catch(showOpenError);
+}
+
 async function openOffer(offer: Offer) {
   try {
     if (IN_APP_BROWSER_STORES.has(offer.store)) {
-      await WebBrowser.openBrowserAsync(offer.link, {
-        toolbarColor: colors.background,
-        controlsColor: colors.text,
-        dismissButtonStyle: 'close',
-        presentationStyle: WebBrowser.WebBrowserPresentationStyle.FULL_SCREEN,
-      });
+      await WebBrowser.openBrowserAsync(offer.link, BROWSER_OPTIONS);
       return;
     }
     // Demais lojas: o link de afiliado abre direto no app da loja (ou navegador).
     await Linking.openURL(offer.link);
   } catch {
-    Alert.alert('Não foi possível abrir', 'Tente novamente em instantes.');
+    showOpenError();
   }
 }
 
@@ -121,14 +139,30 @@ function CategoryChips({ categories, selected, onSelect }: CategoryChipsProps) {
   );
 }
 
-function OffersScreen() {
-  const { offers, updatedAt, error, isLoading, isRefreshing, refresh } = useOffers();
+interface OffersScreenProps {
+  feed: ReturnType<typeof useOffers>;
+  favoriteIds: ReadonlySet<string>;
+  onToggleFavorite: (offer: Offer) => void;
+}
+
+function OffersScreen({ feed, favoriteIds, onToggleFavorite }: OffersScreenProps) {
+  const { offers, updatedAt, error, isLoading, isRefreshing, refresh } = feed;
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState(ALL_CATEGORIES);
 
   const categories = useMemo(() => listCategories(offers), [offers]);
   const visible = useMemo(() => filterOffers(offers, query, category), [offers, query, category]);
-  const renderItem = useCallback(({ item }: { item: Offer }) => <OfferCard offer={item} onOpen={openOffer} />, []);
+  const renderItem = useCallback(
+    ({ item }: { item: Offer }) => (
+      <OfferCard
+        offer={item}
+        onOpen={openOffer}
+        isFavorite={favoriteIds.has(item.id)}
+        onToggleFavorite={onToggleFavorite}
+      />
+    ),
+    [favoriteIds, onToggleFavorite],
+  );
 
   const countLabel = `${visible.length} ${visible.length === 1 ? 'oferta' : 'ofertas'}`;
   const subtitle = updatedAt ? `${countLabel} · atualizado ${formatUpdatedAt(updatedAt)}` : countLabel;
@@ -178,25 +212,22 @@ function OffersScreen() {
     ) : undefined;
 
   return (
-    <SafeAreaView style={styles.container} edges={['top']}>
-      <FlatList
-        data={visible}
-        keyExtractor={(item) => item.id}
-        renderItem={renderItem}
-        ItemSeparatorComponent={Separator}
-        ListHeaderComponent={header}
-        ListEmptyComponent={empty}
-        ListFooterComponent={footer}
-        refreshControl={
-          <RefreshControl refreshing={isRefreshing} onRefresh={() => refresh('pull')} tintColor={colors.text} />
-        }
-        keyboardShouldPersistTaps="handled"
-        keyboardDismissMode="on-drag"
-        initialNumToRender={8}
-        windowSize={7}
-      />
-      <StatusBar style="dark" />
-    </SafeAreaView>
+    <FlatList
+      data={visible}
+      keyExtractor={(item) => item.id}
+      renderItem={renderItem}
+      ItemSeparatorComponent={Separator}
+      ListHeaderComponent={header}
+      ListEmptyComponent={empty}
+      ListFooterComponent={footer}
+      refreshControl={
+        <RefreshControl refreshing={isRefreshing} onRefresh={() => refresh('pull')} tintColor={colors.text} />
+      }
+      keyboardShouldPersistTaps="handled"
+      keyboardDismissMode="on-drag"
+      initialNumToRender={8}
+      windowSize={7}
+    />
   );
 }
 
@@ -204,16 +235,65 @@ function Separator() {
   return <View style={styles.separator} />;
 }
 
+function Main() {
+  const [tab, setTab] = useState<Tab>('offers');
+  const feed = useOffers();
+  const { favorites, favoriteIds, toggle, areAlertsOn, setAlerts } = useFavorites(feed.offers);
+  const favoriteItems = useMemo(() => {
+    // Sem lista (carregando ou sem internet), não dá para dizer que a oferta saiu.
+    const isFeedLoaded = feed.offers.length > 0;
+    return listFavoriteItems(favorites, isFeedLoaded ? feed.offers : favorites.map((f) => f.offer));
+  }, [favorites, feed.offers]);
+  const dropCount = favoriteItems.filter((item) => item.drop !== null).length;
+
+  useAlertOpened(useCallback(() => setTab('favorites'), []));
+
+  // Botão voltar do Android: das outras abas, volta para as ofertas antes de sair.
+  useEffect(() => {
+    if (tab === 'offers') return;
+    const subscription = BackHandler.addEventListener('hardwareBackPress', () => {
+      setTab('offers');
+      return true;
+    });
+    return () => subscription.remove();
+  }, [tab]);
+
+  const alerts = ALERTS_SUPPORTED ? <AlertsToggle isOn={areAlertsOn} onChange={setAlerts} /> : undefined;
+
+  return (
+    <SafeAreaView style={styles.container}>
+      {/* A lista fica montada para não perder a posição ao trocar de aba. */}
+      <View style={[styles.screen, tab !== 'offers' && styles.hidden]}>
+        <OffersScreen feed={feed} favoriteIds={favoriteIds} onToggleFavorite={toggle} />
+      </View>
+      {tab === 'favorites' && (
+        <View style={styles.screen}>
+          <FavoritesScreen items={favoriteItems} onOpen={openOffer} onToggleFavorite={toggle} alerts={alerts} />
+        </View>
+      )}
+      {tab === 'about' && (
+        <View style={styles.screen}>
+          <AboutScreen onOpenLink={openInApp} alerts={alerts} />
+        </View>
+      )}
+      <TabBar selected={tab} onSelect={setTab} dropCount={dropCount} />
+      <StatusBar style="dark" />
+    </SafeAreaView>
+  );
+}
+
 export default function App() {
   return (
     <SafeAreaProvider>
-      <OffersScreen />
+      <Main />
     </SafeAreaProvider>
   );
 }
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background },
+  screen: { flex: 1 },
+  hidden: { display: 'none' },
   hero: { paddingHorizontal: space.lg, paddingTop: space.lg, paddingBottom: space.md },
   brand: { fontSize: 34, fontWeight: '800', color: colors.text, letterSpacing: -1 },
   subtitle: { fontSize: 13, color: colors.muted, marginTop: 2 },
