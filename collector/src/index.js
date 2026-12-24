@@ -14,7 +14,7 @@ const OUTPUT_FILE = path.join(ROOT, 'public', 'offers.json');
 const APP_DEV_FILE = path.join(ROOT, 'app', 'public', 'offers.json');
 
 function buildSources(env, keywords) {
-  const sources = [{ name: 'Manuais', run: async () => loadManualOffers(MANUAL_FILE) }];
+  const sources = [{ name: 'Manuais', guaranteed: true, run: async () => loadManualOffers(MANUAL_FILE) }];
   if (env.SHOPEE_APP_ID && env.SHOPEE_SECRET) {
     sources.push({
       name: 'Shopee',
@@ -40,6 +40,7 @@ async function main() {
   const keywords = JSON.parse(fs.readFileSync(KEYWORDS_FILE, 'utf8'));
   const sources = buildSources(process.env, keywords);
   const results = [];
+  const guaranteed = [];
   let failures = 0;
 
   // Uma loja com erro não derruba as outras.
@@ -47,14 +48,15 @@ async function main() {
     try {
       const offers = await source.run();
       console.info(`[${source.name}] ${offers.length} ofertas`);
-      results.push(offers);
+      if (source.guaranteed) guaranteed.push(...offers);
+      else results.push(offers);
     } catch (error) {
       failures += 1;
       console.error(`[${source.name}] falhou: ${error.message}`);
     }
   }
 
-  const offers = mergeOffers(results);
+  const offers = mergeOffers(results, { guaranteed });
   if (offers.length === 0 && failures > 0) {
     // Não sobrescreve o arquivo bom anterior com uma lista vazia.
     throw new Error('Nenhuma oferta obtida; offers.json mantido como estava.');
