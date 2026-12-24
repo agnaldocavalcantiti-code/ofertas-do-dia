@@ -60,15 +60,28 @@ function isIsoDate(value) {
   return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value));
 }
 
-/** Remove duplicadas, ordena pelo maior desconto e limita o total. */
-function mergeOffers(lists, limit = MAX_OFFERS) {
-  const byId = new Map();
-  for (const offer of lists.flat()) {
-    if (offer && !byId.has(offer.id)) byId.set(offer.id, offer);
-  }
-  return [...byId.values()]
-    .sort((a, b) => b.discount - a.discount || a.price - b.price)
-    .slice(0, limit);
+function byBestDiscount(a, b) {
+  return b.discount - a.discount || a.price - b.price;
+}
+
+/**
+ * Remove duplicadas, ordena pelo maior desconto e limita o total.
+ * As ofertas de `guaranteed` (as manuais) ocupam as vagas primeiro; `lists` completa o resto.
+ */
+function mergeOffers(lists, { guaranteed = [], limit = MAX_OFFERS } = {}) {
+  const seen = new Set();
+  const pickBest = (offers, slots) => {
+    const unique = offers.filter((offer) => {
+      if (!offer || seen.has(offer.id)) return false;
+      seen.add(offer.id);
+      return true;
+    });
+    return unique.sort(byBestDiscount).slice(0, slots);
+  };
+
+  const kept = pickBest(guaranteed, limit);
+  const rest = pickBest(lists.flat(), limit - kept.length);
+  return [...kept, ...rest].sort(byBestDiscount);
 }
 
 module.exports = { createOffer, mergeOffers, toNumber, isHttpUrl, MAX_OFFERS };

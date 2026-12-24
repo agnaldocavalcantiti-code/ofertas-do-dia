@@ -39,6 +39,24 @@ test('mergeOffers remove duplicadas e ordena pelo maior desconto', () => {
   assert.deepEqual(merged.map((o) => o.id), ['Shopee:b', 'Shopee:a']);
 });
 
+test('mergeOffers mantém as ofertas manuais mesmo com desconto menor que as das lojas', () => {
+  const manual = createOffer({ ...base, id: 'm', store: 'Mercado Livre' });
+  const shopee = [60, 80, 100].map((originalPrice) => createOffer({ ...base, id: originalPrice, originalPrice }));
+  const merged = mergeOffers([shopee], { guaranteed: [manual], limit: 3 });
+  assert.deepEqual(merged.map((o) => o.id), ['Shopee:100', 'Shopee:80', 'Mercado Livre:m']);
+});
+
+test('mergeOffers respeita o limite e não repete oferta manual que também veio da loja', () => {
+  const [a, b, c] = ['a', 'b', 'c'].map((id) => createOffer({ ...base, id }));
+  assert.deepEqual(mergeOffers([[a, c]], { guaranteed: [a, b], limit: 3 }).map((o) => o.id), ['Shopee:a', 'Shopee:b', 'Shopee:c']);
+  assert.equal(mergeOffers([[c]], { guaranteed: [a, b], limit: 1 }).length, 1);
+});
+
+test('buildSources garante vaga só para as ofertas manuais', () => {
+  const sources = buildSources({ SHOPEE_APP_ID: 'a', SHOPEE_SECRET: 'b' }, []);
+  assert.deepEqual(sources.filter((s) => s.guaranteed).map((s) => s.name), ['Manuais']);
+});
+
 test('shopeeAuthHeader assina appId+timestamp+payload+secret com SHA256', () => {
   const expected = crypto.createHash('sha256').update('123' + '1700' + '{}' + 'sec').digest('hex');
   assert.equal(
