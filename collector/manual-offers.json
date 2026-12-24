@@ -17,7 +17,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 2548.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB63335606",
@@ -37,7 +37,7 @@
     "rating": 4.8,
     "soldCount": 100000,
     "basePrice": 1034,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -59,13 +59,13 @@
     "rating": 4.9,
     "soldCount": 50000,
     "basePrice": 1059,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB81040696",
     "title": "Celular Motorola Moto G06 128gb 4gb Ram Orange Laranja",
     "store": "Mercado Livre",
-    "price": 799.43,
+    "price": 899.1,
     "originalPrice": 1699,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_849630-MLA120228470163_102026-F.webp",
     "link": "https://meli.la/1w5Zb3k",
@@ -79,7 +79,7 @@
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 793.48,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -87,7 +87,7 @@
     "id": "MLB36476927",
     "title": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
     "store": "Mercado Livre",
-    "price": 735.08,
+    "price": 715.76,
     "originalPrice": 1096,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_920822-MLA99469912962_112025-F.webp",
     "link": "https://meli.la/2nUQ6P3",
@@ -101,14 +101,14 @@
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 739.1,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB23042752",
     "title": "Placa-Mãe ASRock B450M Steel Legend AM4 DDR4 M-ATX com 2 Slots M.2",
     "store": "Mercado Livre",
-    "price": 674,
-    "originalPrice": 729.9,
+    "price": 669,
+    "originalPrice": 769,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_875617-MLA99977505459_112025-F.webp",
     "link": "https://meli.la/1C3Q4dS",
     "category": "Informática",
@@ -116,19 +116,19 @@
     "expiresAt": "2026-12-27",
     "seller": "Mega Byte",
     "officialStore": true,
-    "installments": "12x R$ 65,18",
+    "installments": "12x R$ 64,69",
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 5000,
     "basePrice": 729.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB22492221",
     "title": "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto",
     "store": "Mercado Livre",
-    "price": 796,
-    "originalPrice": 1397,
+    "price": 826,
+    "originalPrice": 1311,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_846714-MLA99464080574_112025-F.webp",
     "link": "https://meli.la/1VWsx2E",
     "category": "Informática",
@@ -136,12 +136,12 @@
     "expiresAt": "2026-12-27",
     "seller": "GHOX",
     "officialStore": true,
-    "installments": "12x R$ 76,97",
+    "installments": "12x R$ 79,87",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 691.2,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -163,7 +163,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 1059,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB22661333",
@@ -183,7 +183,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 450,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB36700033",
@@ -203,14 +203,14 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 1499,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB35152824",
     "title": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
     "store": "Mercado Livre",
-    "price": 1719,
-    "originalPrice": 1859,
+    "price": 1884,
+    "originalPrice": 1899,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_935641-MLA99453190476_112025-F.webp",
     "link": "https://meli.la/2Ug8NaJ",
     "category": "Informática",
@@ -223,7 +223,9 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 1799,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB45967231",
@@ -243,7 +245,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 144.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB41630968",
@@ -263,7 +265,7 @@
     "rating": 4.8,
     "soldCount": 5000,
     "basePrice": 480,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -285,7 +287,7 @@
     "rating": 0,
     "soldCount": 25,
     "basePrice": 999,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB51865733",
@@ -305,7 +307,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 4752,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -327,7 +329,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 327,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB26915018",
@@ -347,7 +349,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 2941,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB51884839",
@@ -367,7 +369,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 6499.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB34285433",
@@ -387,7 +389,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 647.27,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -409,7 +411,7 @@
     "rating": 4.7,
     "soldCount": 1000,
     "basePrice": 328,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB7191399554",
@@ -429,13 +431,13 @@
     "rating": 4.7,
     "soldCount": 5000,
     "basePrice": 129.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB6297621690",
     "title": "Kit 10 Cuecas Boxer Zorba Algodão Sem Costura Box Masculina 3 Brancos - 2 Marinhos - 2 Mesclas - 3 Pretos Confortável G ( 46 - 48 ) Cueca Box Cueca Algodão Cueca Sem Costura",
     "store": "Mercado Livre",
-    "price": 159.99,
+    "price": 193.9,
     "originalPrice": 449.99,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_636872-MLB108031861308_032026-F.webp",
     "link": "https://meli.la/1UvzV4b",
@@ -444,12 +446,14 @@
     "expiresAt": "2026-12-27",
     "seller": "BLOG MODA DO DIA BRASIL",
     "officialStore": false,
-    "installments": null,
+    "installments": "12x R$ 19,19",
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 159.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB20628863",
@@ -469,13 +473,13 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 157.34,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB4723259905",
     "title": "Relógio Olevs 3615 Masculino Aço A Prova D'água Luminoso",
     "store": "Mercado Livre",
-    "price": 99,
+    "price": 128.16,
     "originalPrice": 320.4,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_786789-MLB112468111703_052026-F.webp",
     "link": "https://meli.la/1i6W7to",
@@ -489,7 +493,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 128.16,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB87417979",
@@ -509,7 +513,7 @@
     "rating": 4.9,
     "soldCount": 500,
     "basePrice": 119.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB79377221",
@@ -529,7 +533,7 @@
     "rating": 4.6,
     "soldCount": 10000,
     "basePrice": 39.98,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB25656186",
@@ -549,7 +553,7 @@
     "rating": 4.6,
     "soldCount": 50000,
     "basePrice": 52.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB28616816",
@@ -569,7 +573,7 @@
     "rating": 4.7,
     "soldCount": 10000,
     "basePrice": 34.43,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB7783572330",
@@ -589,9 +593,7 @@
     "rating": 0,
     "soldCount": 100,
     "basePrice": 3879,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
-    "hidden": true,
-    "hiddenReason": "indisponível"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB72160006",
@@ -611,7 +613,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 69.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB61442262",
@@ -631,14 +633,14 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 64.6,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB6607592280",
     "title": "Kit 4 Toalhas De Banho Premium 100% Algodão Grandes Felpudas",
     "store": "Mercado Livre",
-    "price": 69.9,
-    "originalPrice": 89.9,
+    "price": 89.9,
+    "originalPrice": null,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_801794-MLB109480456794_042026-F.webp",
     "link": "https://meli.la/1cqCkfo",
     "category": "Casa",
@@ -651,7 +653,9 @@
     "rating": 4.3,
     "soldCount": 10000,
     "basePrice": 69.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB7894692408",
@@ -671,14 +675,14 @@
     "rating": 0,
     "soldCount": 250000,
     "basePrice": 45.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB81507084",
     "title": "Soprador de Ar Portátil Woosh Recarregável, Para Limpeza e Acender Churrasqueira",
     "store": "Mercado Livre",
-    "price": 39.99,
-    "originalPrice": 99.99,
+    "price": 99.99,
+    "originalPrice": null,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_602232-MLA123645223161_122026-F.webp",
     "link": "https://meli.la/1MskL4K",
     "category": "Casa",
@@ -691,7 +695,9 @@
     "rating": 4.6,
     "soldCount": 10000,
     "basePrice": 44.29,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB80698023",
@@ -708,10 +714,10 @@
     "officialStore": true,
     "installments": "10x R$ 659,90 sem juros",
     "freeShipping": true,
-    "rating": 4.8,
+    "rating": 4.9,
     "soldCount": 500,
     "basePrice": 6099,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -733,7 +739,7 @@
     "rating": 4.7,
     "soldCount": 10000,
     "basePrice": 59.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -755,7 +761,7 @@
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 507.3,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -763,8 +769,8 @@
     "id": "MLB4870704364",
     "title": "Kit 1 Monzi 35 Ml Limpa Prata 1 Flanela Magica Original",
     "store": "Mercado Livre",
-    "price": 22.79,
-    "originalPrice": 39.99,
+    "price": 39.99,
+    "originalPrice": null,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_717500-MLB82863749948_032025-F.webp",
     "link": "https://meli.la/2nKWoXw",
     "category": "Casa",
@@ -777,7 +783,9 @@
     "rating": 4.8,
     "soldCount": 50000,
     "basePrice": 22.79,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB6149247602",
@@ -797,13 +805,13 @@
     "rating": 4.7,
     "soldCount": 1000,
     "basePrice": 141.39,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB3240424598",
     "title": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
     "store": "Mercado Livre",
-    "price": 69.8,
+    "price": 62.82,
     "originalPrice": 199.98,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_872253-MLB96642336275_102025-F.webp",
     "link": "https://meli.la/2vURUgh",
@@ -817,7 +825,7 @@
     "rating": 4.8,
     "soldCount": 250000,
     "basePrice": 69.8,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB44029447",
@@ -837,13 +845,13 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 79.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB70065017",
     "title": "Relógio Inteligente Smartwatch Aurafit Am05 Tela Amoled 1.43 Laranja Sport Preto",
     "store": "Mercado Livre",
-    "price": 226.8,
+    "price": 236.28,
     "originalPrice": 315,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_808348-MLA111994755843_052026-F.webp",
     "link": "https://meli.la/1oq1MBz",
@@ -852,18 +860,20 @@
     "expiresAt": "2026-12-27",
     "seller": null,
     "officialStore": false,
-    "installments": "6x R$ 37,80 sem juros",
+    "installments": "6x R$ 39,38 sem juros",
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 226.8,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB4321927376",
     "title": "Boneca Bebê Reborn Silicone Realista Original Pode Dar Banho",
     "store": "Mercado Livre",
-    "price": 99.89,
+    "price": 99.9,
     "originalPrice": 199.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_996199-MLB109027923759_032026-F.webp",
     "link": "https://meli.la/1WapP6n",
@@ -877,14 +887,16 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 99.89,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB69565361",
     "title": "Chapinha Profissional 2 em 1 Prancha de Cabelo para Progressiva Bivolt 230°C Cerâmica com Íons Negativos Display LED Aquecimento Alisadora Rápido 15S Cabo 360° Rosa com Luva e Acessórios Viagem",
     "store": "Mercado Livre",
-    "price": 98.04,
-    "originalPrice": 258,
+    "price": 97.93,
+    "originalPrice": 282,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_654465-MLA118109198585_092026-F.webp",
     "link": "https://meli.la/2idPzGd",
     "category": "Beleza",
@@ -897,7 +909,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 119.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB73509551",
@@ -917,7 +929,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 93.06,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -939,7 +951,7 @@
     "rating": 0,
     "soldCount": 25,
     "basePrice": 1990,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -961,13 +973,13 @@
     "rating": 4.4,
     "soldCount": 10000,
     "basePrice": 48.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB65374941",
     "title": "Eps-6905 Balanca Inteligente Bluetooth Com App Tela Lcd Vidro Temperado 180kg Eps-6905 Preto Epsilon",
     "store": "Mercado Livre",
-    "price": 24.9,
+    "price": 25.79,
     "originalPrice": 59.99,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_941738-MLA106814881195_022026-F.webp",
     "link": "https://meli.la/2btyWEv",
@@ -981,7 +993,9 @@
     "rating": 4.8,
     "soldCount": 100000,
     "basePrice": 24.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB47469219",
@@ -1001,7 +1015,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 313.14,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB5704297313",
@@ -1021,7 +1035,7 @@
     "rating": 0,
     "soldCount": 100,
     "basePrice": 116.3,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB75505294",
@@ -1041,7 +1055,7 @@
     "rating": 4.9,
     "soldCount": 100000,
     "basePrice": 32.9,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB1824627450",
@@ -1061,13 +1075,13 @@
     "rating": 4.3,
     "soldCount": 1000,
     "basePrice": 96.99,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB4278710193",
     "title": "Bebê Boneca Reborn Menina Fofinha Corpinho Silicone Maddie",
     "store": "Mercado Livre",
-    "price": 92.89,
+    "price": 99.9,
     "originalPrice": 199.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_753658-MLB96615693507_102025-F.webp",
     "link": "https://meli.la/1JMVGeT",
@@ -1081,9 +1095,9 @@
     "rating": 4,
     "soldCount": 1000,
     "basePrice": 92.89,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
-    "hiddenReason": "indisponível"
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB5449311871",
@@ -1103,7 +1117,7 @@
     "rating": null,
     "soldCount": null,
     "basePrice": 321.52,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB50196682",
@@ -1123,15 +1137,15 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 50000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB33997846",
     "title": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
     "store": "Mercado Livre",
-    "price": 434,
+    "price": 474.9,
     "basePrice": 699.9,
-    "originalPrice": 699.9,
+    "originalPrice": 499.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_773668-MLA123448241961_122026-F.webp",
     "link": "https://meli.la/16REwwg",
     "category": "Games",
@@ -1143,15 +1157,15 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB18010993",
     "title": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto",
     "store": "Mercado Livre",
-    "price": 439.9,
+    "price": 474.9,
     "basePrice": 449,
-    "originalPrice": 449,
+    "originalPrice": 499.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_759059-MLA99508283678_112025-F.webp",
     "link": "https://meli.la/1vcsWAv",
     "category": "Games",
@@ -1163,7 +1177,9 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB51757399",
@@ -1183,7 +1199,7 @@
     "freeShipping": false,
     "rating": 4.1,
     "soldCount": 10000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB39960346",
@@ -1203,7 +1219,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1225,7 +1241,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 500,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB74108173",
@@ -1245,13 +1261,13 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB57081243",
     "title": "Console PlayStation 5 Slim Digital - Pacote Astro Bot e Gran Turismo 7 - Branco",
     "store": "Mercado Livre",
-    "price": 5725,
+    "price": 5670,
     "basePrice": 5850,
     "originalPrice": 5850,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_789138-MLA92968175729_092025-F.webp",
@@ -1261,17 +1277,17 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 550,27",
+    "installments": "12x R$ 544,98",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB48468943",
     "title": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível",
     "store": "Mercado Livre",
-    "price": 148,
+    "price": 149.1,
     "basePrice": 157.31,
     "originalPrice": 209,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_743438-MLA105468591979_012026-F.webp",
@@ -1285,7 +1301,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB24588020",
@@ -1303,17 +1319,17 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": true,
-    "rating": 4.8,
+    "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB58623212",
     "title": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder",
     "store": "Mercado Livre",
-    "price": 1899,
+    "price": 2199,
     "basePrice": 1999,
-    "originalPrice": 2699,
+    "originalPrice": 2999,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_928841-MLA93525033946_102025-F.webp",
     "link": "https://meli.la/2RuoDbG",
     "category": "Games",
@@ -1321,11 +1337,13 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 192,14",
+    "installments": "12x R$ 211,45",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB47044981",
@@ -1345,7 +1363,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1353,9 +1371,9 @@
     "id": "MLB47519001",
     "title": "Fone de Ouvido Eardbud AIWA AWS-EB-05-B Bluetooth IPX4 24 Horas de bateria",
     "store": "Mercado Livre",
-    "price": 119,
+    "price": 125.47,
     "basePrice": 125.47,
-    "originalPrice": 169.9,
+    "originalPrice": 145.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_980288-MLA99966340125_112025-F.webp",
     "link": "https://meli.la/28EmxBv",
     "category": "Eletrônicos",
@@ -1367,7 +1385,7 @@
     "freeShipping": true,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB15578948",
@@ -1385,17 +1403,17 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": false,
-    "rating": 4.8,
+    "rating": 0,
     "soldCount": 250000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB27080589",
     "title": "Kit 2 Refil De Água Acqua Pure Electrolux Pe12a Pe12b Pe12g Pc01x, Cor Cinza",
     "store": "Mercado Livre",
-    "price": 156.9,
+    "price": 151.9,
     "basePrice": 147.74,
-    "originalPrice": 199.99,
+    "originalPrice": 260,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_764049-MLA114244626520_082026-F.webp",
     "link": "https://meli.la/2S6Ei4N",
     "category": "Casa",
@@ -1407,7 +1425,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-23T17:47:02.079Z",
+    "checkedAt": "2026-12-24T10:01:37.547Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1429,7 +1447,7 @@
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 500000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB22511808",
@@ -1449,15 +1467,15 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB70393569",
     "title": "Chaleira Elétrica 1,8l Ferve Água Rápido Inox Café Chá Inox",
     "store": "Mercado Livre",
-    "price": 37.99,
+    "price": 36.73,
     "basePrice": 43.61,
-    "originalPrice": 51.9,
+    "originalPrice": 39.5,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_811182-MLA111346833822_052026-F.webp",
     "link": "https://meli.la/2FJ7Q62",
     "category": "Casa",
@@ -1469,7 +1487,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB80559379",
@@ -1489,7 +1507,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB77835608",
@@ -1509,7 +1527,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   },
   {
     "id": "MLB5210370565",
@@ -1529,6 +1547,6 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 100,
-    "checkedAt": "2026-12-23T17:47:02.079Z"
+    "checkedAt": "2026-12-24T10:01:37.547Z"
   }
 ]
