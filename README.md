@@ -107,7 +107,13 @@ eas build --platform ios       # gera o app para a App Store
 eas submit
 ```
 
-Antes, troque `com.seunome.ofertasdodia` em `app/app.json` por um identificador seu.
+O identificador do app é `com.agnaldocavalcanti.ofertasdodia` e não pode mudar depois da primeira publicação.
+A chave de assinatura fica guardada na sua conta Expo: não coloque chave nem senha no repositório.
+
+### Favoritos e alerta de queda de preço
+
+Os favoritos ficam só no aparelho. Com o alerta ligado, o app confere a lista a cada 6 horas ou mais (o Android decide
+a hora exata, conforme bateria e internet) e mostra uma notificação se um favorito baixar. Não há servidor nem custo.
 
 ## Custos (o que é grátis e o que não é)
 
