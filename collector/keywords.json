@@ -8,5 +8,15 @@
   { "keyword": "vestido feminino", "category": "Moda" },
   { "keyword": "skincare", "category": "Beleza" },
   { "keyword": "perfume", "category": "Beleza" },
-  { "keyword": "brinquedo", "category": "Infantil" }
+  { "keyword": "brinquedo", "category": "Infantil" },
+  { "keyword": "ssd nvme", "category": "Informática" },
+  { "keyword": "memória ram", "category": "Informática" },
+  { "keyword": "placa de vídeo", "category": "Informática" },
+  { "keyword": "placa mãe", "category": "Informática" },
+  { "keyword": "processador", "category": "Informática" },
+  { "keyword": "notebook", "category": "Informática" },
+  { "keyword": "monitor gamer", "category": "Informática" },
+  { "keyword": "teclado mecânico", "category": "Informática" },
+  { "keyword": "mouse gamer", "category": "Informática" },
+  { "keyword": "pendrive", "category": "Informática" }
 ]

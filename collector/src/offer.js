@@ -1,6 +1,6 @@
 // Formato único de oferta usado pelo app, independente da loja de origem.
 
-const MAX_OFFERS = 300;
+const MAX_OFFERS = 1300;
 
 function toNumber(value) {
   const n = typeof value === 'number' ? value : parseFloat(String(value ?? '').replace(',', '.'));

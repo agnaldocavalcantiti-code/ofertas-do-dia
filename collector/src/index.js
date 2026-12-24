@@ -36,6 +36,15 @@ function buildSources(env, keywords) {
   return sources;
 }
 
+function countByStoreAndCategory(offers) {
+  const counts = {};
+  for (const { store, category } of offers) {
+    const key = `${store} / ${category}`;
+    counts[key] = (counts[key] ?? 0) + 1;
+  }
+  return counts;
+}
+
 async function main() {
   const keywords = JSON.parse(fs.readFileSync(KEYWORDS_FILE, 'utf8'));
   const sources = buildSources(process.env, keywords);
@@ -66,6 +75,7 @@ async function main() {
   fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify(output, null, 2));
   console.info(`Gravadas ${offers.length} ofertas em public/offers.json`);
+  console.info(`Por loja e categoria: ${JSON.stringify(countByStoreAndCategory(offers))}`);
   // Cópia para o app em modo de teste (npm run dev), se a pasta existir.
   if (fs.existsSync(path.dirname(APP_DEV_FILE))) fs.copyFileSync(OUTPUT_FILE, APP_DEV_FILE);
 }
