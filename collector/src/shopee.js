@@ -5,8 +5,9 @@ const { createOffer } = require('./offer');
 
 const ENDPOINT = 'https://open-api.affiliate.shopee.com.br/graphql';
 const PAGE_LIMIT = 30;
-const TIMEOUT_MS = 20_000;
-const RETRY_DELAYS_MS = [2_000, 5_000];
+const TIMEOUT_MS = 15_000;
+// A busca por palavra da Shopee tem falhado ao acaso com o erro 10000; por isso, até 8 tentativas.
+const RETRY_DELAYS_MS = [1_500, 2_000, 3_000, 3_000, 5_000, 5_000, 5_000];
 const RETRYABLE_CODES = new Set([10000, 10030]); // erro interno da Shopee e excesso de consultas
 const MAX_INITIAL_FAILURES = 3; // se as primeiras palavras falharem todas, a Shopee está fora do ar
 
