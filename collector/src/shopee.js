@@ -2,6 +2,7 @@
 // Os links retornados em `offerLink` já são seus links de afiliado.
 const crypto = require('node:crypto');
 const { createOffer } = require('./offer');
+const { guessCategory, normalizeText } = require('./category');
 
 const ENDPOINT = 'https://open-api.affiliate.shopee.com.br/graphql';
 const PAGE_LIMIT = 30;
@@ -24,6 +25,23 @@ function buildQuery(keyword) {
   return `{ productOfferV2(keyword: ${JSON.stringify(keyword)}, sortType: 2, page: 1, limit: ${PAGE_LIMIT}) {
     nodes { itemId productName priceMin priceMax priceDiscountRate imageUrl offerLink shopName }
   } }`;
+}
+
+// A busca da Shopee devolve muita coisa sem relação com a palavra ("notebook" traz notas adesivas,
+// "processador" traz triturador de alimentos). Produtos com estas palavras no título ficam de fora.
+const SKIP_WORDS = ['chaveiro', 'fidget', 'calculadora', 'etiqueta', 'notas adesivas', 'adesivos personalizados', 'adesivo natalino', 'papel fotografico', 'papel sulfite', 'insulfilm', ' tag ', ' tags ', 'fotos reveladas', 'cr2032'];
+
+/**
+ * Categoria pelo título; se o título não indica nenhuma, usa a da palavra buscada, mas só se o título
+ * tiver a palavra. Retorna null para produtos sem relação com a busca.
+ */
+function shopeeCategory(title, keyword, keywordCategory) {
+  const plain = ` ${normalizeText(String(title))} `;
+  if (SKIP_WORDS.some((w) => plain.includes(w))) return null;
+  const guessed = guessCategory(title);
+  if (guessed !== 'Geral') return guessed;
+  const words = normalizeText(keyword).split(/\s+/).filter(Boolean);
+  return words.every((w) => plain.includes(w)) ? keywordCategory : null;
 }
 
 function mapShopeeNode(node, category) {
@@ -98,7 +116,10 @@ async function fetchShopee({ appId, secret, keywords, retryDelaysMs = RETRY_DELA
   for (const { keyword, category } of keywords) {
     try {
       const nodes = await searchWithRetry({ appId, secret, keyword }, retryDelaysMs);
-      results.push(...nodes.map((n) => mapShopeeNode(n, category)));
+      for (const node of nodes) {
+        const nodeCategory = shopeeCategory(node.productName ?? '', keyword, category);
+        if (nodeCategory) results.push(mapShopeeNode(node, nodeCategory));
+      }
       succeeded += 1;
     } catch (error) {
       failed += 1;
@@ -110,4 +131,4 @@ async function fetchShopee({ appId, secret, keywords, retryDelaysMs = RETRY_DELA
   return results.filter(Boolean);
 }
 
-module.exports = { fetchShopee, shopeeAuthHeader, mapShopeeNode };
+module.exports = { fetchShopee, shopeeAuthHeader, mapShopeeNode, shopeeCategory };

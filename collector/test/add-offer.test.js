@@ -130,3 +130,11 @@ test('upsertOffer substitui o mesmo produto sem duplicar e sem alterar a lista o
   assert.equal(original.length, 2);
   assert.equal(original[0].price, undefined);
 });
+
+test('guessCategory: palavras que vêm antes das outras', () => {
+  assert.equal(guessCategory('Mini Triturador Elétrico Processador de Alimentos'), 'Casa');
+  assert.equal(guessCategory('Mochila Executiva Notebook'), 'Moda');
+  assert.equal(guessCategory('Smartwatch com monitor cardíaco'), 'Eletrônicos');
+  assert.equal(guessCategory('Pasta Térmica para Processador PS4'), 'Informática');
+  assert.equal(guessCategory('Memória Kingston DDR4 8GB'), 'Informática');
+});

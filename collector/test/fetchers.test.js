@@ -63,9 +63,9 @@ test('fetchShopee tenta de novo quando a Shopee dá erro interno', async (t) => 
 test('fetchShopee mantém as outras palavras quando uma continua falhando', async (t) => {
   mockShopeeSequence(t, [systemError, systemError, shopeeOk]);
   t.mock.method(console, 'warn', () => {});
-  const two = [...keywords, { keyword: 'perfume', category: 'Beleza' }];
+  const two = [...keywords, { keyword: 'fone sem fio', category: 'Eletrônicos' }];
   const offers = await fetchShopee({ appId: 'id', secret: 's', keywords: two, retryDelaysMs: [0] });
-  assert.deepEqual(offers.map((o) => o.category), ['Beleza']);
+  assert.deepEqual(offers.map((o) => o.category), ['Eletrônicos']);
 });
 
 test('fetchShopee desiste se as primeiras palavras falharem e não repete chave recusada', async (t) => {
@@ -111,4 +111,15 @@ test('loadManualOffers ignora ofertas vencidas e inválidas', () => {
   assert.deepEqual(loadManualOffers(path.join(path.dirname(file), 'nao-existe.json')), []);
   fs.writeFileSync(file, '{}');
   assert.throws(() => loadManualOffers(file), /precisa ser uma lista/);
+});
+
+test('shopeeCategory: categoria pelo título e descarta o que não tem relação com a busca', () => {
+  const { shopeeCategory } = require('../src/shopee');
+  assert.equal(shopeeCategory('Mini Triturador Elétrico - Processador de Alimentos', 'processador', 'Informática'), 'Casa');
+  assert.equal(shopeeCategory('300 Folhas Notas Adesivas Bookmarks', 'notebook', 'Informática'), null);
+  assert.equal(shopeeCategory('Mochila Executiva Notebook', 'notebook', 'Informática'), 'Moda');
+  assert.equal(shopeeCategory('Processador AMD Ryzen 5 5500', 'processador', 'Informática'), 'Informática');
+  assert.equal(shopeeCategory('Base Blocos de Montar Placa Clássica', 'placa mãe', 'Informática'), 'Infantil');
+  assert.equal(shopeeCategory('Organizador de gaveta', 'organizador', 'Casa'), 'Casa'); // título sem categoria: usa a da busca
+  assert.equal(shopeeCategory('Insulfilm Película fume', 'organizador', 'Casa'), null);
 });

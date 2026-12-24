@@ -5,6 +5,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { parseMercadoLivrePage } = require('./mercadolivre-page');
+const { guessCategory } = require('./category');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const MANUAL_FILE = path.join(ROOT, 'collector', 'manual-offers.json');
@@ -12,29 +13,6 @@ const DEFAULT_DAYS = 7;
 const BROWSER_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0 Safari/537.36';
 const ALLOWED_HOSTS = ['meli.la', 'mercadolivre.com', 'www.mercadolivre.com', 'mercadolivre.com.br', 'www.mercadolivre.com.br'];
-
-// Palavra no título -> categoria do app (primeira que bater).
-const CATEGORY_KEYWORDS = [
-  ['Games', ['playstation', 'ps5', 'ps4', 'xbox', 'nintendo', 'joystick', 'dualsense', 'dualshock', 'console', 'gift card', 'razer gold', 'headset gamer', 'fone de ouvido gamer']],
-  ['Informática', ['placa de vídeo', 'placa gráfica', 'placa grafica', 'placa mãe', 'placa-mãe', 'placa mae', 'notebook', 'ssd', 'processador', 'monitor', 'teclado', 'mouse', 'memória ram', 'gabinete', 'cartão de memória', 'micro sd', 'pendrive']],
-  ['Eletrônicos', ['fone', 'celular', 'smartphone', 'smartwatch', 'carregador', 'tv ', 'smart tv', 'caixa de som', 'tablet']],
-  ['Casa', ['mesa', 'sala', 'copo', 'garrafa', 'flanela', 'limpa', 'balança', 'toalha', 'cadeira de escritório', 'cadeira escritório', 'soprador', 'churrasqueira', 'espelho', 'torneira', 'manta', 'sofá', 'lixeira', 'cozinha', 'banheiro', 'furadeira', 'parafusadeira', 'ferramenta', 'air fryer', 'fritadeira', 'panela', 'aspirador', 'cafeteira', 'liquidificador', 'organizador', 'colchão', 'refil', 'chaleira', 'mixer', 'cozedor', 'ventilador']],
-  ['Moda', ['cueca', 'meia', 'tênis', 'camiseta', 'vestido', 'calça', 'jaqueta', 'bolsa', 'relógio']],
-  ['Beleza', ['faciais', 'creme', 'sérum', 'facial', 'labial', 'gloss', 'batom', 'perfume', 'skincare', 'maquiagem', 'shampoo', 'secador', 'chapinha']],
-  ['Esporte', ['triciclo', 'pesca', 'camping', 'bicicleta', 'patins', 'academia', 'esteira', 'halter']],
-  ['Infantil', ['brinquedo', 'baralho', 'jogos', 'boneca', 'lego', 'infantil']],
-];
-
-// Minúsculas e sem acento: "Placa De Video" e "placa de vídeo" viram a mesma coisa.
-function normalizeText(text) {
-  return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-}
-
-function guessCategory(title) {
-  const plain = ` ${normalizeText(title)} `;
-  const match = CATEGORY_KEYWORDS.find(([, words]) => words.some((w) => plain.includes(normalizeText(w))));
-  return match?.[0] ?? 'Geral';
-}
 
 function parseArgs(argv) {
   const [link, ...rest] = argv;
