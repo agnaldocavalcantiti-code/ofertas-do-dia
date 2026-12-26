@@ -3,8 +3,8 @@
     "id": "MLB77247350",
     "title": "Placa gráfica Gigabyte Radeon Rx 9050 Gaming Oc 8gb Gddr6",
     "store": "Mercado Livre",
-    "price": 3058.9,
-    "originalPrice": null,
+    "price": 2629,
+    "originalPrice": 2859,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_801416-MLA116120319105_082026-F.webp",
     "link": "https://meli.la/13aRZzz",
     "category": "Informática",
@@ -12,12 +12,12 @@
     "expiresAt": "2026-12-27",
     "seller": "TNT Info",
     "officialStore": true,
-    "installments": "10x R$ 305,89 sem juros",
+    "installments": "12x R$ 252,69",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 2548.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -25,7 +25,7 @@
     "id": "MLB63335606",
     "title": "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\", Nfc, Ip54 - Preto",
     "store": "Mercado Livre",
-    "price": 1177.7,
+    "price": 1059,
     "originalPrice": 1855,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_864503-MLA118251143201_092026-F.webp",
     "link": "https://meli.la/1tQY2D5",
@@ -39,7 +39,7 @@
     "rating": 4.8,
     "soldCount": 100000,
     "basePrice": 1034,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -47,7 +47,7 @@
     "id": "MLB55044657",
     "title": "Celular Samsung Galaxy A17 Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc, Ip54 - Cinza",
     "store": "Mercado Livre",
-    "price": 969,
+    "price": 920.55,
     "originalPrice": 1499,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_807545-MLA91949036595_092025-F.webp",
     "link": "https://meli.la/22NBovo",
@@ -61,7 +61,7 @@
     "rating": 4.9,
     "soldCount": 50000,
     "basePrice": 1059,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB81040696",
@@ -81,7 +81,7 @@
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 793.48,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -103,7 +103,7 @@
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 739.1,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB23042752",
@@ -123,7 +123,7 @@
     "rating": 4.8,
     "soldCount": 5000,
     "basePrice": 729.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -131,7 +131,7 @@
     "id": "MLB22492221",
     "title": "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto",
     "store": "Mercado Livre",
-    "price": 826,
+    "price": 846,
     "originalPrice": 1311,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_846714-MLA99464080574_112025-F.webp",
     "link": "https://meli.la/1VWsx2E",
@@ -140,12 +140,12 @@
     "expiresAt": "2026-12-27",
     "seller": "GHOX",
     "officialStore": true,
-    "installments": "12x R$ 79,87",
+    "installments": "12x R$ 81,81",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 691.2,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -167,14 +167,14 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 1059,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB22661333",
     "title": "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto",
     "store": "Mercado Livre",
-    "price": 450,
-    "originalPrice": 600,
+    "price": 480.69,
+    "originalPrice": 637.44,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_807217-MLA99527550222_122025-F.webp",
     "link": "https://meli.la/2c7DLJP",
     "category": "Informática",
@@ -182,12 +182,14 @@
     "expiresAt": "2026-12-27",
     "seller": "Mega Byte",
     "officialStore": true,
-    "installments": "12x R$ 43,52",
+    "installments": "9x R$ 53,41 sem juros",
     "freeShipping": true,
     "rating": 4.8,
-    "soldCount": 1000,
+    "soldCount": 5000,
     "basePrice": 450,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB36700033",
@@ -207,14 +209,14 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 1499,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB35152824",
     "title": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
     "store": "Mercado Livre",
-    "price": 1899,
-    "originalPrice": null,
+    "price": 1719,
+    "originalPrice": 1859,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_935641-MLA99453190476_112025-F.webp",
     "link": "https://meli.la/2Ug8NaJ",
     "category": "Informática",
@@ -222,14 +224,12 @@
     "expiresAt": "2026-12-27",
     "seller": "SETUP NINJA",
     "officialStore": true,
-    "installments": "12x R$ 182,53",
+    "installments": "12x R$ 165,22",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 1799,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
-    "hidden": true,
-    "hiddenReason": "preço subiu"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB45967231",
@@ -249,7 +249,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 144.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB41630968",
@@ -269,7 +269,7 @@
     "rating": 4.8,
     "soldCount": 5000,
     "basePrice": 480,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -291,7 +291,7 @@
     "rating": 0,
     "soldCount": 25,
     "basePrice": 999,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB51865733",
@@ -311,7 +311,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 4752,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -333,7 +333,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 327,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB26915018",
@@ -353,7 +353,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 2941,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -361,8 +361,8 @@
     "id": "MLB51884839",
     "title": "Placa de vídeo Asus Dual Geforce Rtx 5060 Ti 16gb Gddr7 Oc",
     "store": "Mercado Livre",
-    "price": 6850,
-    "originalPrice": null,
+    "price": 6615,
+    "originalPrice": 11050,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_776289-MLA86689321516_062025-F.webp",
     "link": "https://meli.la/1Af1Rfu",
     "category": "Informática",
@@ -375,7 +375,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 6499.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -397,7 +397,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 647.27,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -419,7 +419,7 @@
     "rating": 4.7,
     "soldCount": 1000,
     "basePrice": 328,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB7191399554",
@@ -439,7 +439,7 @@
     "rating": 4.7,
     "soldCount": 5000,
     "basePrice": 129.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB6297621690",
@@ -459,7 +459,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 159.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -481,13 +481,13 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 157.34,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB4723259905",
     "title": "Relógio Olevs 3615 Masculino Aço A Prova D'água Luminoso",
     "store": "Mercado Livre",
-    "price": 120.47,
+    "price": 128.16,
     "originalPrice": 320.4,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_786789-MLB112468111703_052026-F.webp",
     "link": "https://meli.la/1i6W7to",
@@ -501,7 +501,7 @@
     "rating": 4.9,
     "soldCount": 1000,
     "basePrice": 128.16,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB87417979",
@@ -521,7 +521,7 @@
     "rating": 4.9,
     "soldCount": 500,
     "basePrice": 119.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB79377221",
@@ -541,7 +541,7 @@
     "rating": 4.6,
     "soldCount": 10000,
     "basePrice": 39.98,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB25656186",
@@ -561,7 +561,7 @@
     "rating": 4.6,
     "soldCount": 50000,
     "basePrice": 52.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB28616816",
@@ -581,7 +581,7 @@
     "rating": 4.7,
     "soldCount": 10000,
     "basePrice": 34.43,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB7783572330",
@@ -601,7 +601,7 @@
     "rating": 0,
     "soldCount": 100,
     "basePrice": 3879,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "indisponível"
   },
@@ -623,7 +623,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 69.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB61442262",
@@ -643,7 +643,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 64.6,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB6607592280",
@@ -663,7 +663,7 @@
     "rating": 4.3,
     "soldCount": 10000,
     "basePrice": 69.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -685,7 +685,7 @@
     "rating": 0,
     "soldCount": 250000,
     "basePrice": 45.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB81507084",
@@ -705,7 +705,7 @@
     "rating": 4.6,
     "soldCount": 10000,
     "basePrice": 44.29,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB80698023",
@@ -725,7 +725,7 @@
     "rating": 4.9,
     "soldCount": 500,
     "basePrice": 6099,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -747,7 +747,7 @@
     "rating": 4.7,
     "soldCount": 10000,
     "basePrice": 59.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -755,7 +755,7 @@
     "id": "MLB51435621",
     "title": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
     "store": "Mercado Livre",
-    "price": 507.3,
+    "price": 496.62,
     "originalPrice": 899,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-F.webp",
     "link": "https://meli.la/1VQWKoj",
@@ -769,7 +769,7 @@
     "rating": 4.9,
     "soldCount": 10000,
     "basePrice": 507.3,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB4870704364",
@@ -789,7 +789,7 @@
     "rating": 4.8,
     "soldCount": 50000,
     "basePrice": 22.79,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -811,13 +811,13 @@
     "rating": 4.7,
     "soldCount": 1000,
     "basePrice": 141.39,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB3240424598",
     "title": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
     "store": "Mercado Livre",
-    "price": 64.22,
+    "price": 69.8,
     "originalPrice": 199.98,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_872253-MLB96642336275_102025-F.webp",
     "link": "https://meli.la/2vURUgh",
@@ -831,7 +831,7 @@
     "rating": 4.8,
     "soldCount": 250000,
     "basePrice": 69.8,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB44029447",
@@ -851,7 +851,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 79.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB70065017",
@@ -871,7 +871,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 226.8,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -893,7 +893,7 @@
     "rating": 4.8,
     "soldCount": 10000,
     "basePrice": 99.89,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -915,7 +915,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 119.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB73509551",
@@ -935,7 +935,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 93.06,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -957,7 +957,7 @@
     "rating": 0,
     "soldCount": 25,
     "basePrice": 1990,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -979,7 +979,7 @@
     "rating": 4.4,
     "soldCount": 10000,
     "basePrice": 48.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB65374941",
@@ -999,7 +999,7 @@
     "rating": 4.8,
     "soldCount": 100000,
     "basePrice": 24.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1021,7 +1021,7 @@
     "rating": 4.8,
     "soldCount": 1000,
     "basePrice": 313.14,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB5704297313",
@@ -1041,7 +1041,7 @@
     "rating": 0,
     "soldCount": 100,
     "basePrice": 116.3,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB75505294",
@@ -1061,7 +1061,7 @@
     "rating": 4.9,
     "soldCount": 100000,
     "basePrice": 32.9,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB1824627450",
@@ -1081,7 +1081,7 @@
     "rating": 4.3,
     "soldCount": 1000,
     "basePrice": 96.99,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1103,7 +1103,7 @@
     "rating": 4,
     "soldCount": 1000,
     "basePrice": 92.89,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "indisponível"
   },
@@ -1125,15 +1125,15 @@
     "rating": null,
     "soldCount": null,
     "basePrice": 321.52,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB50196682",
     "title": "Sony PlayStation Store Gift Card R$ 150 (Digital)",
     "store": "Mercado Livre",
-    "price": 150,
+    "price": 120,
     "basePrice": 150,
-    "originalPrice": null,
+    "originalPrice": 150,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_902418-MLA116666090065_082026-F.webp",
     "link": "https://meli.la/118dWLF",
     "category": "Games",
@@ -1141,11 +1141,11 @@
     "expiresAt": "2026-12-28",
     "seller": "PlayStation",
     "officialStore": false,
-    "installments": "5x R$ 30,00 sem juros",
+    "installments": "4x R$ 30,00 sem juros",
     "freeShipping": false,
     "rating": 5,
     "soldCount": 50000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB33997846",
@@ -1165,7 +1165,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB18010993",
@@ -1185,7 +1185,7 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1207,7 +1207,7 @@
     "freeShipping": false,
     "rating": 4.2,
     "soldCount": 10000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB39960346",
@@ -1227,7 +1227,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1249,7 +1249,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 500,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB74108173",
@@ -1269,7 +1269,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB57081243",
@@ -1289,13 +1289,13 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB48468943",
     "title": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível",
     "store": "Mercado Livre",
-    "price": 151.34,
+    "price": 152.48,
     "basePrice": 157.31,
     "originalPrice": 209,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_743438-MLA105468591979_012026-F.webp",
@@ -1309,7 +1309,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB24588020",
@@ -1329,7 +1329,7 @@
     "freeShipping": true,
     "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB58623212",
@@ -1349,7 +1349,7 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1357,7 +1357,7 @@
     "id": "MLB47044981",
     "title": "Fone de Ouvido Gamer com Fio - Quantum 100M2 - Driver de 40mm, Microfone Boom Removível, Compatível com PC e Consoles, JBL QuantumSOUND Signature - Preto",
     "store": "Mercado Livre",
-    "price": 158.65,
+    "price": 159.85,
     "basePrice": 159.72,
     "originalPrice": 229,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_913023-MLA110131689717_042026-F.webp",
@@ -1367,11 +1367,13 @@
     "expiresAt": "2026-12-28",
     "seller": "JBL",
     "officialStore": false,
-    "installments": "5x R$ 31,73 sem juros",
+    "installments": "5x R$ 31,97 sem juros",
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB47519001",
@@ -1391,7 +1393,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1413,7 +1415,7 @@
     "freeShipping": false,
     "rating": 0,
     "soldCount": 250000,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1435,7 +1437,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-25T10:07:37.582Z",
+    "checkedAt": "2026-12-26T00:58:00.069Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1457,7 +1459,7 @@
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 500000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB22511808",
@@ -1477,7 +1479,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB70393569",
@@ -1497,7 +1499,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB80559379",
@@ -1517,7 +1519,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB77835608",
@@ -1537,7 +1539,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   },
   {
     "id": "MLB5210370565",
@@ -1557,6 +1559,6 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 100,
-    "checkedAt": "2026-12-25T10:07:37.582Z"
+    "checkedAt": "2026-12-26T00:58:00.069Z"
   }
 ]
