@@ -1143,15 +1143,15 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 50000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB33997846",
     "title": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
     "store": "Mercado Livre",
-    "price": 429.92,
+    "price": 493.8,
     "basePrice": 699.9,
-    "originalPrice": 500,
+    "originalPrice": 633.81,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_773668-MLA123448241961_122026-F.webp",
     "link": "https://meli.la/16REwwg",
     "category": "Games",
@@ -1159,11 +1159,11 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "8x R$ 53,74 sem juros",
-    "freeShipping": true,
+    "installments": "12x R$ 47,75",
+    "freeShipping": false,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB18010993",
@@ -1183,7 +1183,7 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB51757399",
@@ -1201,9 +1201,9 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": false,
-    "rating": 4.1,
+    "rating": 4.2,
     "soldCount": 10000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB39960346",
@@ -1223,7 +1223,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-27T05:17:37.999Z",
+    "checkedAt": "2026-12-27T17:17:01.464Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1245,7 +1245,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 500,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB74108173",
@@ -1265,7 +1265,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB57081243",
@@ -1285,13 +1285,13 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB48468943",
     "title": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível",
     "store": "Mercado Livre",
-    "price": 154.77,
+    "price": 155.93,
     "basePrice": 157.31,
     "originalPrice": 209,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_743438-MLA105468591979_012026-F.webp",
@@ -1305,7 +1305,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB24588020",
@@ -1323,17 +1323,17 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": true,
-    "rating": 4.8,
+    "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB58623212",
     "title": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder",
     "store": "Mercado Livre",
-    "price": 1829,
+    "price": 2182,
     "basePrice": 1999,
-    "originalPrice": 2029,
+    "originalPrice": 2990,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_928841-MLA93525033946_102025-F.webp",
     "link": "https://meli.la/2RuoDbG",
     "category": "Games",
@@ -1341,11 +1341,13 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 211,45",
+    "installments": "12x R$ 209,79",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   },
   {
     "id": "MLB47044981",
@@ -1365,7 +1367,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-27T05:17:37.999Z",
+    "checkedAt": "2026-12-27T17:17:01.464Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1387,13 +1389,13 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB15578948",
     "title": "Liquidificador Turbo Power Mondial 550W - L-99 FB",
     "store": "Mercado Livre",
-    "price": 99.73,
+    "price": 99.74,
     "basePrice": 91.93,
     "originalPrice": 172.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744049-MLA99539379058_122025-F.webp",
@@ -1407,7 +1409,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 250000,
-    "checkedAt": "2026-12-27T05:17:37.999Z",
+    "checkedAt": "2026-12-27T17:17:01.464Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1429,7 +1431,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-27T05:17:37.999Z",
+    "checkedAt": "2026-12-27T17:17:01.464Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1451,7 +1453,7 @@
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 500000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB22511808",
@@ -1471,15 +1473,15 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB70393569",
     "title": "Chaleira Elétrica 1,8l Ferve Água Rápido Inox Café Chá Inox",
     "store": "Mercado Livre",
-    "price": 36.73,
+    "price": 43.61,
     "basePrice": 43.61,
-    "originalPrice": 39.5,
+    "originalPrice": 49,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_811182-MLA111346833822_052026-F.webp",
     "link": "https://meli.la/2FJ7Q62",
     "category": "Casa",
@@ -1491,7 +1493,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB80559379",
@@ -1511,7 +1513,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB77835608",
@@ -1531,13 +1533,13 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z"
   },
   {
     "id": "MLB5210370565",
     "title": "Ssd Nvme M.2 2tb Gen 4.0 5000mb/s Darkplayer Pro Gamer Preto",
     "store": "Mercado Livre",
-    "price": 1597,
+    "price": 1611,
     "basePrice": 1597,
     "originalPrice": null,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_970702-MLB117427656319_092026-F.webp",
@@ -1547,10 +1549,12 @@
     "expiresAt": "2026-12-29",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 153,58",
+    "installments": "12x R$ 154,89",
     "freeShipping": false,
     "rating": 5,
     "soldCount": 100,
-    "checkedAt": "2026-12-27T05:17:37.999Z"
+    "checkedAt": "2026-12-27T17:17:01.464Z",
+    "hidden": true,
+    "hiddenReason": "preço subiu"
   }
 ]
