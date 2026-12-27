@@ -1143,15 +1143,15 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 50000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB33997846",
     "title": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W",
     "store": "Mercado Livre",
-    "price": 474.9,
+    "price": 429.92,
     "basePrice": 699.9,
-    "originalPrice": 499.9,
+    "originalPrice": 500,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_773668-MLA123448241961_122026-F.webp",
     "link": "https://meli.la/16REwwg",
     "category": "Games",
@@ -1159,19 +1159,19 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 41,97",
-    "freeShipping": false,
+    "installments": "8x R$ 53,74 sem juros",
+    "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB18010993",
     "title": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto",
     "store": "Mercado Livre",
-    "price": 419.9,
+    "price": 439.9,
     "basePrice": 449,
-    "originalPrice": 529.99,
+    "originalPrice": 449,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_759059-MLA99508283678_112025-F.webp",
     "link": "https://meli.la/1vcsWAv",
     "category": "Games",
@@ -1179,11 +1179,11 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 40,60",
+    "installments": "12x R$ 42,54",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 100000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB51757399",
@@ -1201,9 +1201,9 @@
     "officialStore": false,
     "installments": null,
     "freeShipping": false,
-    "rating": 4.2,
+    "rating": 4.1,
     "soldCount": 10000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB39960346",
@@ -1223,7 +1223,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 250000,
-    "checkedAt": "2026-12-26T16:47:29.984Z",
+    "checkedAt": "2026-12-27T05:17:37.999Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1245,7 +1245,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 500,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB74108173",
@@ -1265,15 +1265,15 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB57081243",
     "title": "Console PlayStation 5 Slim Digital - Pacote Astro Bot e Gran Turismo 7 - Branco",
     "store": "Mercado Livre",
-    "price": 5799,
+    "price": 5699,
     "basePrice": 5850,
-    "originalPrice": 5850,
+    "originalPrice": 5999,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_789138-MLA92968175729_092025-F.webp",
     "link": "https://meli.la/2JTuSMh",
     "category": "Games",
@@ -1281,17 +1281,17 @@
     "expiresAt": "2026-12-28",
     "seller": null,
     "officialStore": false,
-    "installments": "12x R$ 557,47",
+    "installments": "12x R$ 547,77",
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB48468943",
     "title": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível",
     "store": "Mercado Livre",
-    "price": 150.21,
+    "price": 154.77,
     "basePrice": 157.31,
     "originalPrice": 209,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_743438-MLA105468591979_012026-F.webp",
@@ -1305,7 +1305,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 50000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB24588020",
@@ -1325,15 +1325,15 @@
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 250000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB58623212",
     "title": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder",
     "store": "Mercado Livre",
-    "price": 2199,
+    "price": 1829,
     "basePrice": 1999,
-    "originalPrice": 2999,
+    "originalPrice": 2029,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_928841-MLA93525033946_102025-F.webp",
     "link": "https://meli.la/2RuoDbG",
     "category": "Games",
@@ -1345,9 +1345,7 @@
     "freeShipping": true,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-26T16:47:29.984Z",
-    "hidden": true,
-    "hiddenReason": "preço subiu"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB47044981",
@@ -1367,7 +1365,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-26T16:47:29.984Z",
+    "checkedAt": "2026-12-27T05:17:37.999Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1375,9 +1373,9 @@
     "id": "MLB47519001",
     "title": "Fone de Ouvido Eardbud AIWA AWS-EB-05-B Bluetooth IPX4 24 Horas de bateria",
     "store": "Mercado Livre",
-    "price": 129,
+    "price": 125.47,
     "basePrice": 125.47,
-    "originalPrice": 164.9,
+    "originalPrice": 145.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_980288-MLA99966340125_112025-F.webp",
     "link": "https://meli.la/28EmxBv",
     "category": "Eletrônicos",
@@ -1389,15 +1387,13 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-26T16:47:29.984Z",
-    "hidden": true,
-    "hiddenReason": "preço subiu"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB15578948",
     "title": "Liquidificador Turbo Power Mondial 550W - L-99 FB",
     "store": "Mercado Livre",
-    "price": 100.49,
+    "price": 99.73,
     "basePrice": 91.93,
     "originalPrice": 172.9,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744049-MLA99539379058_122025-F.webp",
@@ -1411,7 +1407,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 250000,
-    "checkedAt": "2026-12-26T16:47:29.984Z",
+    "checkedAt": "2026-12-27T05:17:37.999Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1433,7 +1429,7 @@
     "freeShipping": false,
     "rating": 4.9,
     "soldCount": 10000,
-    "checkedAt": "2026-12-26T16:47:29.984Z",
+    "checkedAt": "2026-12-27T05:17:37.999Z",
     "hidden": true,
     "hiddenReason": "preço subiu"
   },
@@ -1455,7 +1451,7 @@
     "freeShipping": true,
     "rating": 4.8,
     "soldCount": 500000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB22511808",
@@ -1475,7 +1471,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 100000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB70393569",
@@ -1495,7 +1491,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB80559379",
@@ -1515,7 +1511,7 @@
     "freeShipping": false,
     "rating": 4.7,
     "soldCount": 10000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB77835608",
@@ -1535,7 +1531,7 @@
     "freeShipping": false,
     "rating": 4.8,
     "soldCount": 10000,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   },
   {
     "id": "MLB5210370565",
@@ -1555,6 +1551,6 @@
     "freeShipping": false,
     "rating": 5,
     "soldCount": 100,
-    "checkedAt": "2026-12-26T16:47:29.984Z"
+    "checkedAt": "2026-12-27T05:17:37.999Z"
   }
 ]
